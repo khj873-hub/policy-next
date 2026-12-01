@@ -1,726 +1,11 @@
 {
-  "updatedAt": "2026. 11. 30. PM 6:25:01",
-  "total": 1316,
+  "updatedAt": "2026. 12. 2. AM 1:59:12",
+  "total": 1148,
   "items": [
-    {
-      "id": "PBLN_000000000128131",
-      "title": "[경남] 2026년 4차 뿌리기업 맞춤형 제조로봇 공정연구 및 보급사업 지원대상기업 모집 수정 공고",
-      "dday": 0,
-      "region": "경남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-25 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128131",
-      "createdAt": "2026-11-26 09:14:20"
-    },
-    {
-      "id": "PBLN_000000000128117",
-      "title": "[경북] CES 2027 경상북도 글로벌 비즈니스 지원사업 모집 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-24 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128117",
-      "createdAt": "2026-11-25 10:16:19"
-    },
-    {
-      "id": "PBLN_000000000128113",
-      "title": "[충북] 옥천군 2026년 기업 정주여건 개선사업 모집 연장 공고",
-      "dday": 0,
-      "region": "충북",
-      "amount": "최대 2억원",
-      "target": "중소기업",
-      "deadline": "2026-11-19 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128113",
-      "createdAt": "2026-11-25 09:48:38"
-    },
-    {
-      "id": "PBLN_000000000128112",
-      "title": "[충남] 서천군 2026년 2차 일자리창출 우수기업 인증제 모집 공고",
-      "dday": 0,
-      "region": "충남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-18 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128112",
-      "createdAt": "2026-11-25 09:41:59"
-    },
-    {
-      "id": "PBLN_000000000128103",
-      "title": "2026년 한국건강증진개발원 기술자료 임치 계획 공고",
-      "dday": 0,
-      "region": "보건",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-14 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128103",
-      "createdAt": "2026-11-24 13:25:53"
-    },
-    {
-      "id": "PBLN_000000000128099",
-      "title": "[제주] 2026년 5차 양식장 친환경에너지보급사업(인버터) 대상자 모집 공고",
-      "dday": 0,
-      "region": "제주",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-23 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128099",
-      "createdAt": "2026-11-24 13:17:58"
-    },
-    {
-      "id": "PBLN_000000000128089",
-      "title": "2026년 4차 울산 남구 지역산업위기대응 맞춤형 지원사업 수혜기업 모집 공고",
-      "dday": 0,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-24 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128089",
-      "createdAt": "2026-11-24 09:58:15"
-    },
-    {
-      "id": "PBLN_000000000128083",
-      "title": "한국철도공사 중소기업 산업안전 AI 전환 지원과제 AI-RAIL 부스터 중소기업 모집 공고",
-      "dday": 0,
-      "region": "전국",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-23 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128083",
-      "createdAt": "2026-11-23 15:05:41"
-    },
-    {
-      "id": "PBLN_000000000128072",
-      "title": "2027년 소재ㆍ부품ㆍ장비 양산성능평가 지원사업 총괄주관연구개발기관 모집 공고",
-      "dday": 0,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128072",
-      "createdAt": "2026-11-23 13:03:28"
-    },
-    {
-      "id": "PBLN_000000000128004",
-      "title": "[강원] 춘천시 2026년 외식업 로컬푸드 사용 인증(봄애취애(봄愛취愛)) 신청 공고",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-17 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128004",
-      "createdAt": "2026-11-18 13:24:51"
-    },
-    {
-      "id": "PBLN_000000000127985",
-      "title": "[대전] 2026년 에너지 자급자족형 인프라 구축 및 운영사업 에너지효율 컨설팅 지원기업 모집 공고",
-      "dday": 0,
-      "region": "대전",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-17 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127985",
-      "createdAt": "2026-11-18 09:55:13"
-    },
-    {
-      "id": "PBLN_000000000127972",
-      "title": "[경기] 2026년 국내ㆍ외 물산업 박람회 전시지원 참여기업 추가모집 공고",
-      "dday": 0,
-      "region": "경기",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-16 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127972",
-      "createdAt": "2026-11-17 13:11:07"
-    },
-    {
-      "id": "PBLN_000000000127927",
-      "title": "[전남광주] 광양시 2026년 하반기 아동친화업소 존중(尊重) Zone 지원사업 참여자 모집 공고 ",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-10 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127927",
-      "createdAt": "2026-11-13 13:28:27"
-    },
-    {
-      "id": "PBLN_000000000127921",
-      "title": "[부산] 북구 2027년 유기질비료지원사업 추가ㆍ변경신청 공고",
-      "dday": 0,
-      "region": "부산",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-10 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127921",
-      "createdAt": "2026-11-13 13:11:54"
-    },
-    {
-      "id": "PBLN_000000000127905",
-      "title": "[경기] 이천시 2026년 6차 해외규격인증 지원사업 참여기업 모집 공고",
-      "dday": 0,
-      "region": "경기",
-      "amount": "최대 1,500만원",
-      "target": "중소기업",
-      "deadline": "2026-11-12 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127905",
-      "createdAt": "2026-11-13 09:42:01"
-    },
-    {
-      "id": "PBLN_000000000127897",
-      "title": "[경기] 구리시 2027년 유기질비료 지원사업 추가 신청접수 공고",
-      "dday": 0,
-      "region": "경기",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-12 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127897",
-      "createdAt": "2026-11-12 13:47:41"
-    },
-    {
-      "id": "PBLN_000000000127895",
-      "title": "[강원] 양양군 2027년 청년어촌정착지원 사업자 모집 공고",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127895",
-      "createdAt": "2026-11-12 13:39:12"
-    },
-    {
-      "id": "PBLN_000000000127893",
-      "title": "[강원] 정선군 2026년 수출 신선농산물 공동선별비 지원 사업 신청 안내 공고",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-10 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127893",
-      "createdAt": "2026-11-12 13:19:30"
-    },
-    {
-      "id": "PBLN_000000000127887",
-      "title": "[전남광주] 여수시 2026년 청정어장 굴 전략품목 육성 지원사업 대상자 모집 공고",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-11 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127887",
-      "createdAt": "2026-11-12 10:53:40"
-    },
-    {
-      "id": "PBLN_000000000127858",
-      "title": "2027년 스페인 바르셀로나 비타푸드 전시회(Vitafoods Europe 2027) 한국관 참가기업 모집 공고",
-      "dday": 0,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-11 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127858",
-      "createdAt": "2026-11-11 11:10:04"
-    },
-    {
-      "id": "PBLN_000000000127824",
-      "title": "[충남] 서천군 2027년 청년어촌정착지원 사업대상자 모집 공고",
-      "dday": 0,
-      "region": "충남",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "2026-11-13 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127824",
-      "createdAt": "2026-11-10 13:42:06"
-    },
-    {
-      "id": "PBLN_000000000127819",
-      "title": "[전북] 고창군 2027년 청년어촌정착 지원사업 모집 공고",
-      "dday": 0,
-      "region": "전북",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127819",
-      "createdAt": "2026-11-10 13:16:33"
-    },
-    {
-      "id": "PBLN_000000000127816",
-      "title": "[전북] 군산시 2026년 7차 수산물 유통시설 장비(저온저장고) 지원사업 모집 공고",
-      "dday": 0,
-      "region": "전북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127816",
-      "createdAt": "2026-11-10 11:32:49"
-    },
-    {
-      "id": "PBLN_000000000127807",
-      "title": "[경북] 2026년 K-AI 경북형 동반성장 주력산업 육성 지원사업 컨소시엄 모집 재공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127807",
-      "createdAt": "2026-11-10 10:43:56"
-    },
-    {
-      "id": "PBLN_000000000127804",
-      "title": "2026년 3차 친환경인증선박 보급지원사업 공고",
-      "dday": 0,
-      "region": "해양",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-09 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127804",
-      "createdAt": "2026-11-10 10:25:45"
-    },
-    {
-      "id": "PBLN_000000000127803",
-      "title": "[전남광주] 청년 희망 일자리 지원사업 참여기업ㆍ참여청년 모집 재공고(변경 수정)",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-06-29 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127803",
-      "createdAt": "2026-11-10 10:20:35"
-    },
-    {
-      "id": "PBLN_000000000127761",
-      "title": "[경북] 포항시 2026년 유망강소기업 성장전략 컨설팅 정부 성장 지원사업 및 브랜드 선정 지원 참여기업 수시 모집 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-06 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127761",
-      "createdAt": "2026-11-09 09:40:30"
-    },
-    {
-      "id": "PBLN_000000000127732",
-      "title": "[전남광주] 진도군 2027년 청년어촌정착 지원사업 모집 공고",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-05 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127732",
-      "createdAt": "2026-11-06 09:43:11"
-    },
-    {
-      "id": "PBLN_000000000127648",
-      "title": "[강원] 철원군 2026년 수출기업 해외물류비 지원 참여기업 모집 공고",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-02 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127648",
-      "createdAt": "2026-11-03 10:33:31"
-    },
-    {
-      "id": "PBLN_000000000127602",
-      "title": "2027년 코리아그랜드세일 참여기업 모집 공고",
-      "dday": 0,
-      "region": "문화",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-09-14 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127602",
-      "createdAt": "2026-11-02 09:40:16"
-    },
-    {
-      "id": "PBLN_000000000127569",
-      "title": "[경기] 2026년 경기경제자유구역 혁신생태계 조성사업 인력채용 홍보 지원사업 모집 공고",
-      "dday": 0,
-      "region": "경기",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-29 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127569",
-      "createdAt": "2026-10-30 09:30:50"
-    },
-    {
-      "id": "PBLN_000000000127559",
-      "title": "[경남] 고성군 2026년 친환경농산물 생산장려금 지원 계획 공고",
-      "dday": 0,
-      "region": "경남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-26 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127559",
-      "createdAt": "2026-10-29 13:32:31"
-    },
-    {
-      "id": "PBLN_000000000127558",
-      "title": "[경남] 고성군 2026년 친환경인증 수수료 및 분석비 지원 신청 공고",
-      "dday": 0,
-      "region": "경남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-28 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127558",
-      "createdAt": "2026-10-29 13:32:24"
-    },
-    {
-      "id": "PBLN_000000000127557",
-      "title": "2026년 11월 문화산업특화보증 공고",
-      "dday": 0,
-      "region": "문화",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-01 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127557",
-      "createdAt": "2026-10-29 13:28:19"
-    },
-    {
-      "id": "PBLN_000000000127435",
-      "title": "2026년 창업도시 조성 프로젝트 창업도시 모집 공고",
-      "dday": 0,
-      "region": "전국",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-23 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127435",
-      "createdAt": "2026-10-23 13:23:16"
-    },
-    {
-      "id": "PBLN_000000000127344",
-      "title": "[충남] 공주시 2027년 대한민국 밤산업 박람회 해외바이어 초청 수출상담회 참여기업 모집 공고",
-      "dday": 0,
-      "region": "충남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-19 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127344",
-      "createdAt": "2026-10-20 14:13:22"
-    },
-    {
-      "id": "PBLN_000000000127287",
-      "title": "[경북] 포항시 2026년 소상공인 대상 무료 택시지붕광고 참여업체 추가모집 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "소상공인",
-      "deadline": "2026-10-14 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127287",
-      "createdAt": "2026-10-16 13:44:04"
-    },
-    {
-      "id": "PBLN_000000000127265",
-      "title": "2026년 온라인수출플랫폼 사업 수출계약 대응 지원 참여기업 모집 공고",
-      "dday": 0,
-      "region": "전국",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-04-06 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127265",
-      "createdAt": "2026-10-16 10:13:04"
-    },
-    {
-      "id": "PBLN_000000000127203",
-      "title": "[경기] 2026년 4차 사물인터넷(IoT) 설치 지원사업 모집 공고",
-      "dday": 0,
-      "region": "경기",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-08 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127203",
-      "createdAt": "2026-10-14 13:25:22"
-    },
-    {
-      "id": "PBLN_000000000127049",
-      "title": "[전남광주] 목포시 2026년 김 수출 안전성 검사비 지원사업 신청 추가 공고",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-06 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127049",
-      "createdAt": "2026-10-07 14:00:27"
-    },
-    {
-      "id": "PBLN_000000000126996",
-      "title": "[경북] 찾아가는 안전한 작업환경조성 지원사업 참여기업 모집 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-02 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126996",
-      "createdAt": "2026-10-06 11:12:31"
-    },
-    {
-      "id": "PBLN_000000000126976",
-      "title": "2026년 제5차 기업부설창작연구소(전담부서) 인정신청 공고",
-      "dday": 0,
-      "region": "문화",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-01 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126976",
-      "createdAt": "2026-10-06 09:15:37"
-    },
-    {
-      "id": "PBLN_000000000126899",
-      "title": "[강원] 홍천군 2026년 사물인터넷(IoT) 측정기기 부착 지원사업 공고",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-09-28 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126899",
-      "createdAt": "2026-09-30 13:45:02"
-    },
-    {
-      "id": "PBLN_000000000126833",
-      "title": "2026년 AI 기반 바이오 소재 융복합 제품의 정보분석 및 특허 창출 지원 사업 수혜기업 모집 공고",
-      "dday": 0,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-09-22 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126833",
-      "createdAt": "2026-09-29 10:37:33"
-    },
-    {
-      "id": "PBLN_000000000126507",
-      "title": "2026년 중소기업 특성화고 인력양성사업 참여기업 모집 공고",
-      "dday": 0,
-      "region": "전국",
-      "amount": "최대 720만원",
-      "target": "중소기업",
-      "deadline": "2026-09-15 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126507",
-      "createdAt": "2026-09-16 09:53:31"
-    },
-    {
-      "id": "PBLN_000000000126444",
-      "title": "2026년 하반기 직무발명제도 컨설팅 신청 공고",
-      "dday": 0,
-      "region": "지식",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-01-05 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126444",
-      "createdAt": "2026-09-14 13:44:11"
-    },
-    {
-      "id": "PBLN_000000000126442",
-      "title": "[강원] 2026년 멤버십 기업ㆍ졸업팀 등 특화 멘토링 지원사업 참여기업 모집 공고",
-      "dday": 0,
-      "region": "고용",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "2026-08-26 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126442",
-      "createdAt": "2026-09-14 13:40:43"
-    },
-    {
-      "id": "PBLN_000000000126426",
-      "title": "[경남] 2026년 ICT 중소기업 정보보호 지원 사업 수요기업 모집 공고",
-      "dday": 0,
-      "region": "경남",
-      "amount": "최대 360만원",
-      "target": "중소기업",
-      "deadline": "2026-09-11 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126426",
-      "createdAt": "2026-09-14 09:49:44"
-    },
-    {
-      "id": "PBLN_000000000126389",
-      "title": "2026년 하반기 서산시 단체관광객 유치 인센티브 지원 사업 모집 공고",
-      "dday": 0,
-      "region": "충남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-10-01 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126389",
-      "createdAt": "2026-09-10 14:09:20"
-    },
-    {
-      "id": "PBLN_000000000126253",
-      "title": "[전남광주] 2026년 정부출연연 연계 패밀리기업 추가모집 공고",
-      "dday": 0,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-09-07 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126253",
-      "createdAt": "2026-09-08 10:02:01"
-    },
-    {
-      "id": "PBLN_000000000126246",
-      "title": "[경북] 2026년 경량소재산업 경쟁력강화 기술지원사업 연구기관 장비활용 기업지원 재공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-09-07 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126246",
-      "createdAt": "2026-09-08 09:22:13"
-    },
-    {
-      "id": "PBLN_000000000126215",
-      "title": "[경북] 봉화군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "최대 40만원",
-      "target": "소상공인",
-      "deadline": "2026-04-29 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126215",
-      "createdAt": "2026-09-07 11:20:50"
-    },
-    {
-      "id": "PBLN_000000000126212",
-      "title": "[경북] 예천군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "최대 40만원",
-      "target": "소상공인",
-      "deadline": "2026-05-04 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126212",
-      "createdAt": "2026-09-07 11:08:18"
-    },
-    {
-      "id": "PBLN_000000000126146",
-      "title": "[강원] 2026년 강원권 디자인법률자문 서비스 운영 공고(디자인법률자문단 운영사업)",
-      "dday": 0,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-05-08 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126146",
-      "createdAt": "2026-09-04 09:26:24"
-    },
-    {
-      "id": "PBLN_000000000125920",
-      "title": "[경북] 2026년 중소기업 글로벌 온라인몰 입점 지원 참가기업 추가 모집 공고",
-      "dday": 0,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-08-27 ~ 2026-11-30",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125920",
-      "createdAt": "2026-08-28 13:29:25"
-    },
-    {
-      "id": "PBLN_000000000128147",
-      "title": "[전북] 2026년 식품기업 창업프로그램 지원사업 제품 및 서비스 홍보 영상 제작 수혜 기업 모집 공고",
-      "dday": 1,
-      "region": "전북",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "2026-11-25 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128147",
-      "createdAt": "2026-11-26 13:04:44"
-    },
-    {
-      "id": "PBLN_000000000128141",
-      "title": "[충북] 청주시 2026년 소상공인 출산 지원사업 참여자 추가 모집 공고",
-      "dday": 1,
-      "region": "충북",
-      "amount": "지원금 있음",
-      "target": "소상공인",
-      "deadline": "2026-11-25 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128141",
-      "createdAt": "2026-11-26 10:33:43"
-    },
-    {
-      "id": "PBLN_000000000128107",
-      "title": "2026년 의료기기 사업화 촉진 사업 지원 기업 상시 모집 공고",
-      "dday": 1,
-      "region": "산업",
-      "amount": "최대 1천만원",
-      "target": "중소기업",
-      "deadline": "2026-11-24 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128107",
-      "createdAt": "2026-11-24 13:37:14"
-    },
-    {
-      "id": "PBLN_000000000128077",
-      "title": "2026년 양자산업협력사업 시행계획 공고",
-      "dday": 1,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-17 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128077",
-      "createdAt": "2026-11-23 13:31:38"
-    },
-    {
-      "id": "PBLN_000000000128023",
-      "title": "[경북] 김천시 2026년 친환경농산물 재배장려금 지원사업 신청 공고",
-      "dday": 1,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-18 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128023",
-      "createdAt": "2026-11-19 11:12:01"
-    },
-    {
-      "id": "PBLN_000000000128021",
-      "title": "[경북] 상주시 2027년 상주곶감축제 곶감판매부스 참가업체 모집 공고",
-      "dday": 1,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-18 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128021",
-      "createdAt": "2026-11-19 11:04:05"
-    },
-    {
-      "id": "PBLN_000000000127998",
-      "title": "[충남] 부여군 2027년 농특산물 TV홈쇼핑 지원사업 신청 공고",
-      "dday": 1,
-      "region": "충남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-17 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127998",
-      "createdAt": "2026-11-18 11:09:13"
-    },
-    {
-      "id": "PBLN_000000000127997",
-      "title": "[충남] 예산군 2026년 하반기 소상공인 이차보전금 지원신청 공고",
-      "dday": 1,
-      "region": "충남",
-      "amount": "5천만원",
-      "target": "소상공인",
-      "deadline": "2026-11-17 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127997",
-      "createdAt": "2026-11-18 11:08:59"
-    },
-    {
-      "id": "PBLN_000000000127975",
-      "title": "[경남] 거창군 2027년 유기질비료 지원사업 추가 및 변경 신청 공고",
-      "dday": 1,
-      "region": "경남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-10 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127975",
-      "createdAt": "2026-11-17 13:22:00"
-    },
-    {
-      "id": "PBLN_000000000127968",
-      "title": "[경남] 밀양시 2027년 유기질비료 지원사업 추가 변경 신청 공고",
-      "dday": 1,
-      "region": "경남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "2026-11-10 ~ 2026-12-01",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127968",
-      "createdAt": "2026-11-17 11:25:36"
-    },
     {
       "id": "PBLN_000000000128170",
       "title": "[대구] 2026년 3차년도 대구한의대학교 글로컬대학 Start-up with local 프로젝트 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "대구",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -731,7 +16,7 @@
     {
       "id": "PBLN_000000000128132",
       "title": "[충남] 2026년 하반기 국제특송(EMS) 지원사업 추가 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -742,7 +27,7 @@
     {
       "id": "PBLN_000000000128119",
       "title": "[부산] 2026년 사회연대경제 WEEK 팝업빌리지(오프라인 판매기획전) 기업 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "사회적기업",
@@ -753,7 +38,7 @@
     {
       "id": "PBLN_000000000128066",
       "title": "2026년 제주 콘텐츠 물류비 지원 사업 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -764,7 +49,7 @@
     {
       "id": "PBLN_000000000128024",
       "title": "2027년 과천 바로마켓 참여자 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "농림",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -775,7 +60,7 @@
     {
       "id": "PBLN_000000000128005",
       "title": "[강원] 동해시 2027년 청년어촌정착지원 사업 신청자 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -786,7 +71,7 @@
     {
       "id": "PBLN_000000000127935",
       "title": "[전남광주] 영광군 2027년 청년 어촌정착 지원사업 신청자 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "전남",
       "amount": "90만원",
       "target": "창업벤처",
@@ -797,7 +82,7 @@
     {
       "id": "PBLN_000000000127934",
       "title": "[전남광주] 함평군 2027년 청년 어촌정착 지원사업 신청자 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -808,7 +93,7 @@
     {
       "id": "PBLN_000000000127875",
       "title": "[경북] 2026년 2차 경북세일페스타 유통사 입점 마케팅 데이 참여기업 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -819,7 +104,7 @@
     {
       "id": "PBLN_000000000127729",
       "title": "[전남광주] 완도군 2027년 청년어촌정착지원 사업자 모집 공고",
-      "dday": 2,
+      "dday": 1,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -830,7 +115,7 @@
     {
       "id": "PBLN_000000000128176",
       "title": "[경남] 의령군 2026년 7차 소상공인 디지털 인프라 지원 사업 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "경남",
       "amount": "최대 200만원",
       "target": "소상공인",
@@ -841,7 +126,7 @@
     {
       "id": "PBLN_000000000128153",
       "title": "[전남광주] 담양군 2026년 디지털 관광주민증 참여업체 모집 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -852,7 +137,7 @@
     {
       "id": "PBLN_000000000128145",
       "title": "2026년 FTA활용 유공자 포상 계획 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -863,7 +148,7 @@
     {
       "id": "PBLN_000000000128127",
       "title": "[강원] 원주시 2026년 착한가격업소 신규모집 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -874,7 +159,7 @@
     {
       "id": "PBLN_000000000128045",
       "title": "[대전] 2026년 인디게임 IP 마케팅 지원사업 참여기업 모집 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "대전",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -885,7 +170,7 @@
     {
       "id": "PBLN_000000000128042",
       "title": "[대전] 2026년 6차 해외규격인증 획득지원사업 참여기업 모집 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "대전",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -896,7 +181,7 @@
     {
       "id": "PBLN_000000000128038",
       "title": "[제주] 2026년 3차 수산물 유통단계 위생안전 체계구축(자동선별기) 사업 지원계획 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -907,7 +192,7 @@
     {
       "id": "PBLN_000000000127694",
       "title": "2027년 중소기업 계약학과 15기 신입생 모집 공고(단국대학교 경영대학원 글로벌e-SCM학과)",
-      "dday": 3,
+      "dday": 2,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -918,7 +203,7 @@
     {
       "id": "PBLN_000000000127477",
       "title": "2026년 문화산수 충청유람(충남 구곡 탐방) 관광 상품 운영 인센티브 지원 변경 공고",
-      "dday": 3,
+      "dday": 2,
       "region": "충남",
       "amount": "3만원",
       "target": "중소기업",
@@ -927,9 +212,20 @@
       "createdAt": "2026-10-27 09:52:34"
     },
     {
+      "id": "PBLN_000000000128215",
+      "title": "[전남광주] 2026년 전남창조경제혁신센터 국내판로 오픈이노베이션 밋업데이(GS THE FRESH) 참가기업 모집 공고",
+      "dday": 3,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-04",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128215",
+      "createdAt": "2026-12-01 12:24:22"
+    },
+    {
       "id": "PBLN_000000000128200",
       "title": "[전북] 무주군 2027년 모범업소 모집 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -940,7 +236,7 @@
     {
       "id": "PBLN_000000000128197",
       "title": "[경북] 포항시 2026년 수산물 이커머스 지원사업 사업자 선정 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -951,7 +247,7 @@
     {
       "id": "PBLN_000000000128196",
       "title": "[경북] 청도군 2026년 3차 청년자립형스마트팜조성사업 신청 재공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -962,7 +258,7 @@
     {
       "id": "PBLN_000000000128193",
       "title": "[전북] 전주시 2026년 3차 신중년 취업지원사업 참여기업 추가모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전북",
       "amount": "최대 70만원",
       "target": "중소기업",
@@ -973,7 +269,7 @@
     {
       "id": "PBLN_000000000128191",
       "title": "2026년 대구 지역거점 AX 혁신 기술개발 사업 신규지원 대상과제 재공고(표준모델 AX R&D)",
-      "dday": 4,
+      "dday": 3,
       "region": "과학",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -984,7 +280,7 @@
     {
       "id": "PBLN_000000000128162",
       "title": "[전남광주] 고흥군 2027년 농수산물 중앙아시아 홍보(판촉)행사 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -995,7 +291,7 @@
     {
       "id": "PBLN_000000000128156",
       "title": "[전남광주] 2026년 드론기업 역량강화 지원사업 재공고(R&D)",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1006,7 +302,7 @@
     {
       "id": "PBLN_000000000128152",
       "title": "[전남광주] 광양시 2026년 2차 중소기업 박람회 참가경비 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1017,7 +313,7 @@
     {
       "id": "PBLN_000000000128146",
       "title": "2026년 2차 전남광주 AI 유망기업 맞춤형 사업화 지원사업 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1028,7 +324,7 @@
     {
       "id": "PBLN_000000000128139",
       "title": "2027년 중소기업 계약학과 충북대학교 전자정보공학과 석사과정 신입생 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1039,7 +335,7 @@
     {
       "id": "PBLN_000000000128134",
       "title": "[부산] 사하구 2027년 청년어촌정착지원 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "부산",
       "amount": "90만원",
       "target": "창업벤처",
@@ -1050,7 +346,7 @@
     {
       "id": "PBLN_000000000128122",
       "title": "[강원] 원주시 2027년 동계 대학생 직장체험활동 지원사업 참여 기업체 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1061,7 +357,7 @@
     {
       "id": "PBLN_000000000128115",
       "title": "[경북] 울릉군 2027년 유기질비료 지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1072,7 +368,7 @@
     {
       "id": "PBLN_000000000128109",
       "title": "2027년 국산 임산물 판로 확대를 위한 공영홈쇼핑 방송입점 지원사업 업체 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "산림",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1083,7 +379,7 @@
     {
       "id": "PBLN_000000000128101",
       "title": "[경북] 울진군 2026년 6차 여성어업인 특화건강검진 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1094,7 +390,7 @@
     {
       "id": "PBLN_000000000128097",
       "title": "[전남광주] 고흥군 2027년 농수산물 베트남 홍보(판촉)행사 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1105,7 +401,7 @@
     {
       "id": "PBLN_000000000128090",
       "title": "제주 K-뷰티 글로벌 라운지 입점 업체 추가  모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1116,7 +412,7 @@
     {
       "id": "PBLN_000000000128061",
       "title": "[경남] 산청군 일반음식점 우수업소 지정 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1127,7 +423,7 @@
     {
       "id": "PBLN_000000000128026",
       "title": "[충북] 충주시 2026년 농업안정기금 이자차액 지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1138,7 +434,7 @@
     {
       "id": "PBLN_000000000128022",
       "title": "2027년 AI데이터센터 서비스 이용자 정기모집(1트랙) 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "과학",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1149,7 +445,7 @@
     {
       "id": "PBLN_000000000128008",
       "title": "[경기] 안산시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1160,7 +456,7 @@
     {
       "id": "PBLN_000000000128002",
       "title": "[충남] 예산군 2027년 벼 곡물건조기 지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1171,7 +467,7 @@
     {
       "id": "PBLN_000000000128000",
       "title": "[충남] 예산군 2027년 소형농기계 지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1182,7 +478,7 @@
     {
       "id": "PBLN_000000000127957",
       "title": "[경남] 김해시 2026년 5차 중소기업 해외지사화 지원사업 참가기업 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1193,7 +489,7 @@
     {
       "id": "PBLN_000000000127954",
       "title": "[경남] 사천시 2027년 청년 어촌정착지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1204,7 +500,7 @@
     {
       "id": "PBLN_000000000127940",
       "title": "2026년 대구 모빌리티 혁신제품 시험평가 지원 대상 기업 상시모집 연장 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "대구",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1215,7 +511,7 @@
     {
       "id": "PBLN_000000000127928",
       "title": "[전남광주] 보성군 2027년 청년어촌정착 지원사업 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1226,7 +522,7 @@
     {
       "id": "PBLN_000000000127914",
       "title": "[전남광주] 여수시 2027년 수산식품 가공설비 지원 분야 사업자 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1237,7 +533,7 @@
     {
       "id": "PBLN_000000000127898",
       "title": "[경기] 시흥시 2027년 유기질비료 지원사업 추가 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1248,7 +544,7 @@
     {
       "id": "PBLN_000000000127889",
       "title": "[전남광주] 여수시 2027년 수산식품 분야 포장재 지원 사업자 모집 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1259,7 +555,7 @@
     {
       "id": "PBLN_000000000127782",
       "title": "[경북] 상주시 2027년 유기질비료 지원사업 추가ㆍ변경 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1270,7 +566,7 @@
     {
       "id": "PBLN_000000000127772",
       "title": "[제주] 2027년 유기질비료 지원사업 추가ㆍ변경 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1281,7 +577,7 @@
     {
       "id": "PBLN_000000000127740",
       "title": "[전남광주] 화순군 2027년 유기질비료 지원사업 추가ㆍ변경 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1292,7 +588,7 @@
     {
       "id": "PBLN_000000000127716",
       "title": "[전남광주] 구례군 2026년 농수산물 수출 경쟁력 강화 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1303,7 +599,7 @@
     {
       "id": "PBLN_000000000127715",
       "title": "[전남광주] 구례군 2026년 농수산 수출 특화품목 직불금 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1314,7 +610,7 @@
     {
       "id": "PBLN_000000000127689",
       "title": "[경기] 하남시 2027년 유기질비료 지원사업 추가ㆍ변경 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1325,7 +621,7 @@
     {
       "id": "PBLN_000000000127661",
       "title": "[충북] 충주시 2026년 반려동물 동반 출입업소 위생용품 구입비 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1336,7 +632,7 @@
     {
       "id": "PBLN_000000000127660",
       "title": "[경기] 화성시 2027년 유기질비료 지원사업 추가ㆍ변경 신청 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1347,7 +643,7 @@
     {
       "id": "PBLN_000000000127599",
       "title": "[경기] 평택시 2026년 장비 활용 지원사업 기업 모집 연장 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1358,7 +654,7 @@
     {
       "id": "PBLN_000000000126633",
       "title": "[강원] 삼척시 2026년 지역농산물 수출장려금 지원사업 공고",
-      "dday": 4,
+      "dday": 3,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1369,7 +665,7 @@
     {
       "id": "PBLN_000000000126014",
       "title": "[강원] 2026년 디자인어워드(해외) 출품지원 참여기업 모집 재공고",
-      "dday": 4,
+      "dday": 3,
       "region": "강원",
       "amount": "최대 200만원",
       "target": "중소기업",
@@ -1380,7 +676,7 @@
     {
       "id": "PBLN_000000000128168",
       "title": "[전북] 김제시 2026년 2차 수출사다리 지원사업 모집 공고",
-      "dday": 6,
+      "dday": 5,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1391,7 +687,7 @@
     {
       "id": "PBLN_000000000128198",
       "title": "[전북] 남원시 2026년 하반기 착한가격업소 지정 모집 2차 재공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1402,7 +698,7 @@
     {
       "id": "PBLN_000000000128171",
       "title": "2027년 중국 광저우 국제치과전시회(DSC 2027) 수출컨소시엄 국고지원 참가기업 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1413,7 +709,7 @@
     {
       "id": "PBLN_000000000128167",
       "title": "[경북] 구미시 2026년 12월 중소기업 시설자금 융자지원 계획 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "경북",
       "amount": "최대 5억원",
       "target": "중소기업",
@@ -1424,7 +720,7 @@
     {
       "id": "PBLN_000000000128155",
       "title": "여주(인천)휴게소 청년창업매장 입점자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "국토",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1435,7 +731,7 @@
     {
       "id": "PBLN_000000000128110",
       "title": "[충남] 공주시 2027년 농산물 유통시설 현대화 지원사업 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1446,7 +742,7 @@
     {
       "id": "PBLN_000000000128105",
       "title": "[전북] 군산시 2027년 청년 어촌정착지원 사업 지원대상자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1457,7 +753,7 @@
     {
       "id": "PBLN_000000000128064",
       "title": "2026년 K-브랜드 정부인증제도 참여기업 모집 추가 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "지식",
       "amount": "최대 2억원",
       "target": "중소기업",
@@ -1468,7 +764,7 @@
     {
       "id": "PBLN_000000000128056",
       "title": "[경남] 통영시 2027년 청년어촌정착지원사업 신청 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1479,7 +775,7 @@
     {
       "id": "PBLN_000000000128053",
       "title": "[전남광주] 여수시 2027년 수산물 소형저온저장시설사업 사업신청자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1490,7 +786,7 @@
     {
       "id": "PBLN_000000000128035",
       "title": "[전남광주] 장흥군 2027년 청년어촌정착 지원사업 희망자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1501,7 +797,7 @@
     {
       "id": "PBLN_000000000128034",
       "title": "[전남광주] 고흥군 2027년 청년어촌정착지원사업 대상자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1512,7 +808,7 @@
     {
       "id": "PBLN_000000000128029",
       "title": "[제주] 2026년 4분기 노인고용촉진장려금 신청 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1523,7 +819,7 @@
     {
       "id": "PBLN_000000000127966",
       "title": "[전남광주] 여수시 2027년 수산물 직거래 택배비 지원사업 신청자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전남",
       "amount": "300만원",
       "target": "중소기업",
@@ -1534,7 +830,7 @@
     {
       "id": "PBLN_000000000127963",
       "title": "[전남광주] 여수시 2027년 수산식품 국제식품인증 취득 지원사업 신청자 모집 공고",
-      "dday": 7,
+      "dday": 6,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1545,7 +841,7 @@
     {
       "id": "PBLN_000000000128182",
       "title": "[충남] 2027년 농사랑 설 명절 기획전 참여농가 및 경영체 모집 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1556,7 +852,7 @@
     {
       "id": "PBLN_000000000128133",
       "title": "[부산] 남구 2027년 청년어촌정착지원 신청 수정 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "부산",
       "amount": "90만원",
       "target": "창업벤처",
@@ -1567,7 +863,7 @@
     {
       "id": "PBLN_000000000128121",
       "title": "[경남] 진주시 농업기금 융자 특별지원 계획 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1578,7 +874,7 @@
     {
       "id": "PBLN_000000000128092",
       "title": "2026년 2차 해외 온라인 플랫폼 판로지원 사업 참여 소상공인 통합 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -1589,7 +885,7 @@
     {
       "id": "PBLN_000000000128012",
       "title": "[울산] 중구 2026년 4분기 공공기관 연관산업 기업유치 등 지원사업 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "울산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1600,7 +896,7 @@
     {
       "id": "PBLN_000000000128009",
       "title": "[경기] 구리시 2026년 농산물유통사업 물류비 지원 신청 공고",
-      "dday": 8,
+      "dday": 7,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1609,9 +905,20 @@
       "createdAt": "2026-11-18 13:48:15"
     },
     {
+      "id": "PBLN_000000000128204",
+      "title": "[강원] 2027년 이탈리아 볼로냐 코스모프로프 참가 지원사업 참가기업 모집 공고",
+      "dday": 8,
+      "region": "강원",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-09",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128204",
+      "createdAt": "2026-12-01 09:38:46"
+    },
+    {
       "id": "PBLN_000000000128166",
       "title": "2026년 3차 제주 로케이션 영상물 제작비 지원사업 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1622,7 +929,7 @@
     {
       "id": "PBLN_000000000128165",
       "title": "[전남광주] 함평군 2026년 3차 중동 사태 어업용 면세유 유가 연동 보조금 지원사업 모집 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "해양",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1633,7 +940,7 @@
     {
       "id": "PBLN_000000000128159",
       "title": "[전남광주] 신안군 2027년 청년어촌정착 지원사업 대상자 모집 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "전남",
       "amount": "90만원",
       "target": "중소기업",
@@ -1644,7 +951,7 @@
     {
       "id": "PBLN_000000000128136",
       "title": "2026년 창업도시 조성 프로젝트 제조 스타트업-소공인 협업 프로젝트 참여자 모집 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "울산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1655,7 +962,7 @@
     {
       "id": "PBLN_000000000128128",
       "title": "[경기] 김포시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1666,7 +973,7 @@
     {
       "id": "PBLN_000000000128126",
       "title": "[강원] 춘천시 2027년 청년어촌정착지원 사업 지원계획 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1677,7 +984,7 @@
     {
       "id": "PBLN_000000000127755",
       "title": "2026년 산업통상부-공공연구기관ㆍ대학 기술나눔 공고 ",
-      "dday": 9,
+      "dday": 8,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1688,7 +995,7 @@
     {
       "id": "PBLN_000000000127141",
       "title": "2026년 친환경 쇄빙ㆍ내빙선 신조 지원사업 시행 변경 공고",
-      "dday": 9,
+      "dday": 8,
       "region": "해양",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1697,9 +1004,20 @@
       "createdAt": "2026-10-13 10:16:31"
     },
     {
+      "id": "PBLN_000000000128205",
+      "title": "[충남] 청양군 2027년 청년어촌정착지원 사업 참여 신청 공고",
+      "dday": 9,
+      "region": "충남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-10",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128205",
+      "createdAt": "2026-12-01 09:44:46"
+    },
+    {
       "id": "PBLN_000000000128188",
       "title": "2026년 4차 소상공인 온라인 홍보 지원사업 참여기업 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -1710,7 +1028,7 @@
     {
       "id": "PBLN_000000000128173",
       "title": "[경남] 거제시 2027년 청년어촌 정착지원사업 신청 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1721,7 +1039,7 @@
     {
       "id": "PBLN_000000000128157",
       "title": "2027년 상생협력 실증 프로그램 사전 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "기후",
       "amount": "최대 15억원",
       "target": "중소기업",
@@ -1732,7 +1050,7 @@
     {
       "id": "PBLN_000000000128151",
       "title": "[전남광주] 2027년 농식품 제조ㆍ가공 통합 지원사업 대상자 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1743,7 +1061,7 @@
     {
       "id": "PBLN_000000000128150",
       "title": "[전남광주] 2027년 농식품기업 경쟁력강화 사업 대상자 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1754,7 +1072,7 @@
     {
       "id": "PBLN_000000000128148",
       "title": "[전남광주] 2027년 절임염수 재활용 설비 구축 지원사업 대상자 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1765,7 +1083,7 @@
     {
       "id": "PBLN_000000000128144",
       "title": "2026년 4분기 충북혁신도시 공공기관 연관산업 기업유치 등 지원사업 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1776,7 +1094,7 @@
     {
       "id": "PBLN_000000000128102",
       "title": "[전북] 군산시 2026년 3차 어업인 경영안정 지원사업 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1787,7 +1105,7 @@
     {
       "id": "PBLN_000000000128068",
       "title": "[충북] 2026년 수출기업 수출24(해외시장조사) 및 지사화 지원 참가기업 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1798,7 +1116,7 @@
     {
       "id": "PBLN_000000000128060",
       "title": "[경남] 남해군 2027년 청년 어촌정착 지원사업 신청 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1809,7 +1127,7 @@
     {
       "id": "PBLN_000000000128033",
       "title": "2026년 중소기업 기술자료 임치계약 지원사업 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "고용",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1820,7 +1138,7 @@
     {
       "id": "PBLN_000000000127912",
       "title": "2026년 K-푸드 콜드풀링 시범사업 이용업체 모집 변경 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "농림",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1831,7 +1149,7 @@
     {
       "id": "PBLN_000000000127906",
       "title": "2027년 농촌창업 경진대회 참여자 모집 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "농림",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1842,7 +1160,7 @@
     {
       "id": "PBLN_000000000127799",
       "title": "2027년 장애인 고용촉진 유공자 포상 공고",
-      "dday": 10,
+      "dday": 9,
       "region": "고용",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1851,9 +1169,31 @@
       "createdAt": "2026-11-10 10:03:36"
     },
     {
+      "id": "PBLN_000000000128217",
+      "title": "[경기] 안산시 2027년 수산자원보호 직접직불제 사업 공고",
+      "dday": 10,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-11",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128217",
+      "createdAt": "2026-12-01 12:43:58"
+    },
+    {
+      "id": "PBLN_000000000128207",
+      "title": "[충남] 2027년 충남 중국(상하이) 시장개척단 참가기업 모집 공고",
+      "dday": 10,
+      "region": "충남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-11",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128207",
+      "createdAt": "2026-12-01 09:57:33"
+    },
+    {
       "id": "PBLN_000000000128195",
       "title": "2027년 상반기 국제식품박람회(개별) 수산식품 참가업체 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "해양",
       "amount": "최대 600만원",
       "target": "중소기업",
@@ -1864,7 +1204,7 @@
     {
       "id": "PBLN_000000000128192",
       "title": "2027년 상반기 국제식품박람회(종합) 통합한국관 수산식품 참가업체 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "해양",
       "amount": "최대 150만원",
       "target": "중소기업",
@@ -1875,7 +1215,7 @@
     {
       "id": "PBLN_000000000128190",
       "title": "2027년 상반기 무역지원센터 연계 국제박람회(일본 오사카ㆍ호주 멜버른ㆍ케냐 나이로비) 참가업체 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "해양",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1886,7 +1226,7 @@
     {
       "id": "PBLN_000000000128189",
       "title": "2027년 상반기 한국관 운영 국제수산박람회(보스턴ㆍ바르셀로나ㆍ방콕ㆍ도쿄) 참가업체 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "해양",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1897,7 +1237,7 @@
     {
       "id": "PBLN_000000000128181",
       "title": "[전남광주] 2026년 수산물 직거래 장터ㆍ박람회 참가 지원 공고(설맞이 명절 선물전)",
-      "dday": 11,
+      "dday": 10,
       "region": "전남",
       "amount": "최대 300만원",
       "target": "중소기업",
@@ -1908,7 +1248,7 @@
     {
       "id": "PBLN_000000000128174",
       "title": "[충북] 2026년 충북 경제자유구역 입주기업 혁신성장 지원사업 글로벌 사업화 프로그램 참여기업 모집 재공고",
-      "dday": 11,
+      "dday": 10,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1919,7 +1259,7 @@
     {
       "id": "PBLN_000000000128142",
       "title": "[경남] 2027년 지역디지털기초체력지원사업 지역선도기업 사업화지원사업 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1930,7 +1270,7 @@
     {
       "id": "PBLN_000000000128138",
       "title": "[부산] 수영구 2027년 수산자원보호 직불제사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1941,7 +1281,7 @@
     {
       "id": "PBLN_000000000128123",
       "title": "[강원] 고성군 2027년 수산자원보호 직불제 사업자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1952,7 +1292,7 @@
     {
       "id": "PBLN_000000000128111",
       "title": "[충남] 청양군 2026년 하반기 소상공인지원 이자보조금 지원신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "충남",
       "amount": "최대 150만원",
       "target": "소상공인",
@@ -1963,7 +1303,7 @@
     {
       "id": "PBLN_000000000128084",
       "title": "2026년 3차 포텐셜 씨드(Potential Seed) 경작형 프로그램 참여기업 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1974,7 +1314,7 @@
     {
       "id": "PBLN_000000000128059",
       "title": "[경남] 창녕군 2027년 청년어업인 영어 정착지원 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -1985,7 +1325,7 @@
     {
       "id": "PBLN_000000000128055",
       "title": "2026년 소방산업체 시제품 및 인증시료 운송비 지원사업 참가업체 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "소방",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -1996,7 +1336,7 @@
     {
       "id": "PBLN_000000000128044",
       "title": "[경북] 2026년 중소기업ㆍ소상공인 포장재 지원사업 모집 공고(K-통합 마케팅 생태계 조성 사업)",
-      "dday": 11,
+      "dday": 10,
       "region": "경북",
       "amount": "최대 180만원",
       "target": "중소기업",
@@ -2007,7 +1347,7 @@
     {
       "id": "PBLN_000000000128041",
       "title": "전북형 스마트 제조AI 시범공장 조성사업 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2018,7 +1358,7 @@
     {
       "id": "PBLN_000000000128040",
       "title": "[제주] 2026년 하반기 도내 문화콘텐츠 분야 기업 및 인적자원 DB 풀(Pool) 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2029,7 +1369,7 @@
     {
       "id": "PBLN_000000000128039",
       "title": "[전남광주] 완도군 2027년 수산자원보호 직불제 사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2040,7 +1380,7 @@
     {
       "id": "PBLN_000000000128032",
       "title": "[부산] 남구 2027년 수산자원보호 직불제 사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2051,7 +1391,7 @@
     {
       "id": "PBLN_000000000128031",
       "title": "[부산] 영도구 2027년 수산자원보호 직불제 사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2062,7 +1402,7 @@
     {
       "id": "PBLN_000000000128028",
       "title": "[부산] 중구 2027년 수산자원보호직불제 사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2073,7 +1413,7 @@
     {
       "id": "PBLN_000000000128017",
       "title": "[인천] 강화군 2026년 여성어업인 특화건강검진 사업 검진대상자 추가 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "인천",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2084,7 +1424,7 @@
     {
       "id": "PBLN_000000000128015",
       "title": "[인천] 영종구 2027년 수산자원보호 직접지불제(직불제) 신청자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "인천",
       "amount": "150만원",
       "target": "중소기업",
@@ -2095,7 +1435,7 @@
     {
       "id": "PBLN_000000000128014",
       "title": "[인천] 제물포구 2027년 수산자원보호 직접지불제(직불제) 신청자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "인천",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2106,7 +1446,7 @@
     {
       "id": "PBLN_000000000127986",
       "title": "[전북] 부안군 2027년 수산자원보호 직불제 사업 참여자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2117,7 +1457,7 @@
     {
       "id": "PBLN_000000000127976",
       "title": "[경남] 고성군 2027년 수산자원보호 직불제 신청안내 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2128,7 +1468,7 @@
     {
       "id": "PBLN_000000000127973",
       "title": "[경남] 산청군 2027년 딸기 육묘장 시설지원사업 신청 접수 계획 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2139,7 +1479,7 @@
     {
       "id": "PBLN_000000000127970",
       "title": "[경남] 남해군 2027년 수산자원보호 직접지불금 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경남",
       "amount": "150만원",
       "target": "중소기업",
@@ -2150,7 +1490,7 @@
     {
       "id": "PBLN_000000000127959",
       "title": "[부산] 사하구 2027년 수산자원보호 직불제 신청안내 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2161,7 +1501,7 @@
     {
       "id": "PBLN_000000000127956",
       "title": "[부산] 해운대구 2027년 수산자원보호 직불제 신청안내 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2172,7 +1512,7 @@
     {
       "id": "PBLN_000000000127950",
       "title": "[경남] 통영시 2027년 수산자원보호직불제 사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2183,7 +1523,7 @@
     {
       "id": "PBLN_000000000127922",
       "title": "[전남광주] 여수시 2027년 수산공익직불제(수산자원보호직불제) 사업 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2194,7 +1534,7 @@
     {
       "id": "PBLN_000000000127920",
       "title": "[울산] 북구 2027년 수산공익직불제(수산자원보호직불제) 사업 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "울산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2205,7 +1545,7 @@
     {
       "id": "PBLN_000000000127919",
       "title": "[경기] 시흥시 2027년 수산자원보호 직접직불제 사업대상자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2216,7 +1556,7 @@
     {
       "id": "PBLN_000000000127916",
       "title": "[부산] 서구 2027년 수산자원보호 직불제 사업 신청안내 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2227,7 +1567,7 @@
     {
       "id": "PBLN_000000000127888",
       "title": "2026년 4차 해양수산부 혁신제품 지정 시행 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "해양",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2238,7 +1578,7 @@
     {
       "id": "PBLN_000000000127884",
       "title": "2027년 미국 바이오 전시회 (BIO USA 2027)한국관 참가기업 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2249,7 +1589,7 @@
     {
       "id": "PBLN_000000000127866",
       "title": "[강원] 삼척시 2027년 삼척형 청년 스타트업 창업 지원사업 참여자 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "강원",
       "amount": "1,000만원",
       "target": "창업벤처",
@@ -2260,7 +1600,7 @@
     {
       "id": "PBLN_000000000127851",
       "title": "2027년 대한민국 중소기업대회 유공자 포상 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2271,7 +1611,7 @@
     {
       "id": "PBLN_000000000127813",
       "title": "[전남광주] 목포시 2027년 수산자원보호 직불제사업 신청 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2282,7 +1622,7 @@
     {
       "id": "PBLN_000000000127546",
       "title": "[대전] 2026년 창업도시 프로젝트 딥테크 스튜디오 플러스 프로그램 참여기업 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "대전",
       "amount": "최대 2,500만원",
       "target": "창업벤처",
@@ -2293,7 +1633,7 @@
     {
       "id": "PBLN_000000000127499",
       "title": "[경기] 안성시 2026년 소상공인 카드수수료 지원 사업 변경 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "경기",
       "amount": "최대 50만원",
       "target": "소상공인",
@@ -2304,7 +1644,7 @@
     {
       "id": "PBLN_000000000126741",
       "title": "[부산] 2026년 신발산업 해외물류 바우처 지원사업 참가기업 모집 공고",
-      "dday": 11,
+      "dday": 10,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2313,9 +1653,20 @@
       "createdAt": "2026-09-23 09:36:55"
     },
     {
+      "id": "PBLN_000000000128213",
+      "title": "[부산] 2026년 해운항만산업 우수기업 인증 및 지원 사업 역량강화 지원사업 모집 공고(정책연구 2차)",
+      "dday": 12,
+      "region": "부산",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-13",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128213",
+      "createdAt": "2026-12-01 11:05:13"
+    },
+    {
       "id": "PBLN_000000000128069",
       "title": "2027년 1차 바이오 의료기기 해외 진출 지원 제로트러스트 기반구축사업 참여기업 모집 공고",
-      "dday": 13,
+      "dday": 12,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2326,7 +1677,7 @@
     {
       "id": "PBLN_000000000128037",
       "title": "[부산] 동백전 카드수수료 지원사업 수정 공고",
-      "dday": 13,
+      "dday": 12,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -2335,9 +1686,31 @@
       "createdAt": "2026-11-20 09:12:18"
     },
     {
+      "id": "PBLN_000000000128210",
+      "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국금형산업진흥회)",
+      "dday": 13,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128210",
+      "createdAt": "2026-12-01 10:09:41"
+    },
+    {
+      "id": "PBLN_000000000128209",
+      "title": "2027년 일본 도쿄 기계 요소 기술 전시회(M-TECH Tokyo) 한국관 참가기업 모집 공고(한국베어링산업협회)",
+      "dday": 13,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-14",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128209",
+      "createdAt": "2026-12-01 10:09:29"
+    },
+    {
       "id": "PBLN_000000000128175",
       "title": "[경기] 남부권 2026년 4차 중소기업 개발생산판로 맞춤형 지원사업 통합 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2348,7 +1721,7 @@
     {
       "id": "PBLN_000000000128135",
       "title": "[부산] 강서구 2027년 청년어촌정착지원 신청 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "부산",
       "amount": "90만원",
       "target": "창업벤처",
@@ -2359,7 +1732,7 @@
     {
       "id": "PBLN_000000000128125",
       "title": "[강원] 삼척시 2027년 청년어촌정착지원 사업 대상자 모집 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "강원",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2370,7 +1743,7 @@
     {
       "id": "PBLN_000000000128091",
       "title": "[경남] 창원시 2026년 3차 의료기기 부품ㆍ모듈 국산화 및 기술개발 지원사업 연장 공고(AI 빅데이터 기반 의료바이오 첨단기기 연구제조센터 구축사업)",
-      "dday": 14,
+      "dday": 13,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2381,7 +1754,7 @@
     {
       "id": "PBLN_000000000128075",
       "title": "2027년 마이데이터 중계 인프라 운영 지원사업 공모",
-      "dday": 14,
+      "dday": 13,
       "region": "개인",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2392,7 +1765,7 @@
     {
       "id": "PBLN_000000000127944",
       "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 수주전시 단체관(멀티쇼룸) 모집 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "서울",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2403,7 +1776,7 @@
     {
       "id": "PBLN_000000000127943",
       "title": "[경남] 진주시 2026년 중소기업 단체 수출보험료 지원사업 추가 모집 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2414,7 +1787,7 @@
     {
       "id": "PBLN_000000000127942",
       "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 개별 브랜드 모집 공고",
-      "dday": 14,
+      "dday": 13,
       "region": "서울",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2425,7 +1798,7 @@
     {
       "id": "PBLN_000000000128180",
       "title": "2026년 하반기 하동군 단체 관광객 유치 인센티브 지원 연장 공고",
-      "dday": 15,
+      "dday": 14,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2436,7 +1809,7 @@
     {
       "id": "PBLN_000000000128179",
       "title": "[경남] 김해시 제42회 국제의료기기ㆍ병원설비 전시회(KIMES 2027) 참가 기업 모집 공고",
-      "dday": 15,
+      "dday": 14,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2447,7 +1820,7 @@
     {
       "id": "PBLN_000000000128100",
       "title": "[경북] 성주군 2026년 골목형상점가 모집 공고",
-      "dday": 15,
+      "dday": 14,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -2458,7 +1831,7 @@
     {
       "id": "PBLN_000000000128095",
       "title": "[전남광주] 순천시 2027년 청년어촌정착지원사업 신청자 모집 공고",
-      "dday": 15,
+      "dday": 14,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2469,7 +1842,7 @@
     {
       "id": "PBLN_000000000127770",
       "title": "[부산] 소상공인 에너지바우처 지급 시행 수정 공고",
-      "dday": 15,
+      "dday": 14,
       "region": "부산",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -2478,9 +1851,20 @@
       "createdAt": "2026-11-09 10:36:32"
     },
     {
+      "id": "PBLN_000000000128203",
+      "title": "[제주] 2027년 청년어촌정착지원 사업 대상자 모집 공고",
+      "dday": 15,
+      "region": "제주",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-27 ~ 2026-12-16",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128203",
+      "createdAt": "2026-12-01 09:32:35"
+    },
+    {
       "id": "PBLN_000000000128172",
       "title": "[경남] 김해시 2027년 청년창업농 맞춤형 지원사업 공모계획 공고",
-      "dday": 16,
+      "dday": 15,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2491,7 +1875,7 @@
     {
       "id": "PBLN_000000000128027",
       "title": "2027년 농촌진흥청 국립원예특작과학원 산업체 협력연구 참여기업 공고",
-      "dday": 16,
+      "dday": 15,
       "region": "농촌",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2502,7 +1886,7 @@
     {
       "id": "PBLN_000000000127583",
       "title": "2026년 진주시 단체관광객 유치 인센티브 지원계획 연장 공고",
-      "dday": 16,
+      "dday": 15,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2513,7 +1897,7 @@
     {
       "id": "PBLN_000000000128163",
       "title": "[전남광주] 진도군 2027년 해양수산사업 모집 공고",
-      "dday": 17,
+      "dday": 16,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2524,7 +1908,7 @@
     {
       "id": "PBLN_000000000127965",
       "title": "2026년 청년창업가 정주여건 지원 창업기업 모집 공고(대구 AI 활용 청년 기술창업 지원사업)",
-      "dday": 17,
+      "dday": 16,
       "region": "대구",
       "amount": "최대 25만원",
       "target": "창업벤처",
@@ -2535,7 +1919,7 @@
     {
       "id": "PBLN_000000000127653",
       "title": "[경남] 진주시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 17,
+      "dday": 16,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2544,9 +1928,20 @@
       "createdAt": "2026-11-03 11:10:27"
     },
     {
+      "id": "PBLN_000000000128214",
+      "title": "2027년 서울영커리언스 인턴십 참여기업 (사업장ㆍ단체) 모집 공고",
+      "dday": 17,
+      "region": "서울",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-18",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128214",
+      "createdAt": "2026-12-01 11:07:38"
+    },
+    {
       "id": "PBLN_000000000128201",
       "title": "[전북] 임실군 2026년 착한가격업소 지정 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -2557,7 +1952,7 @@
     {
       "id": "PBLN_000000000128185",
       "title": "2026년 4차 반도체 첨단패키징 실증센터 구축사업 수혜기업 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2568,7 +1963,7 @@
     {
       "id": "PBLN_000000000128184",
       "title": "[경남] 하동군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "경남",
       "amount": "6억원",
       "target": "창업벤처",
@@ -2579,7 +1974,7 @@
     {
       "id": "PBLN_000000000128164",
       "title": "[전남광주] 신안군 2027년 1차 해양수산사업 공모 변경 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2590,7 +1985,7 @@
     {
       "id": "PBLN_000000000128161",
       "title": "[전남광주] 2027년 원예특작분야 사업신청ㆍ접수 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2601,7 +1996,7 @@
     {
       "id": "PBLN_000000000128094",
       "title": "[전북] 2026년 10차 전북특별자치도 ILP 서비스 지원사업 ILP 서비스 기술연결 수요기업 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2612,7 +2007,7 @@
     {
       "id": "PBLN_000000000128076",
       "title": "KDB NextONE NextONE 부산 6기 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "금융",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2623,7 +2018,7 @@
     {
       "id": "PBLN_000000000128073",
       "title": "[전북] 2027년 안전한 양식장 인증 참여어가 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2634,7 +2029,7 @@
     {
       "id": "PBLN_000000000128058",
       "title": "[경남] 함안군 2027년 과수 고품질 시설현대화사업 신청 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2645,7 +2040,7 @@
     {
       "id": "PBLN_000000000127982",
       "title": "2026년 임실산타축제 관광객 유치 여행사 인센티브 지원계획 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "전북",
       "amount": "40만원",
       "target": "중소기업",
@@ -2656,7 +2051,7 @@
     {
       "id": "PBLN_000000000127974",
       "title": "[경남] 거창군 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2667,7 +2062,7 @@
     {
       "id": "PBLN_000000000127848",
       "title": "2027년 제1회 신제품(NEP)지정 신규신청(200대 전략품목 포함) 및 유효기간 연장신청 접수 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2678,7 +2073,7 @@
     {
       "id": "PBLN_000000000127580",
       "title": "2027년 현장실습 지원사업 표준현장실습 계절제(동계) 참여기업 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2689,7 +2084,7 @@
     {
       "id": "PBLN_000000000126978",
       "title": "[충북] 2026년 4분기 청년 소상공인 창업응원금 지원 참여자 모집 공고",
-      "dday": 18,
+      "dday": 17,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -2698,9 +2093,20 @@
       "createdAt": "2026-10-06 09:28:17"
     },
     {
+      "id": "PBLN_000000000125008",
+      "title": "물류영역 서비스로봇 공통플랫폼구축 사업 기업 지원 모집 공고",
+      "dday": 17,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-07-31 ~ 2026-12-18",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125008",
+      "createdAt": "2026-08-03 13:22:15"
+    },
+    {
       "id": "PBLN_000000000126296",
       "title": "[제주] 서귀포시 2026년 소상공인 출산급여 지원사업 공고",
-      "dday": 20,
+      "dday": 19,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "여성기업",
@@ -2709,9 +2115,20 @@
       "createdAt": "2026-09-09 09:38:36"
     },
     {
+      "id": "PBLN_000000000128218",
+      "title": "[인천] 인천스타트업파크 부스트 스타트업(MWC 2027) 참가기업 모집 공고",
+      "dday": 20,
+      "region": "인천",
+      "amount": "500만원",
+      "target": "창업벤처",
+      "deadline": "2026-12-01 ~ 2026-12-21",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128218",
+      "createdAt": "2026-12-01 12:44:48"
+    },
+    {
       "id": "PBLN_000000000128065",
       "title": "2026년 문화기술 활용 콘텐츠개발ㆍ실증지원사업(글로벌 협력) 사업 공고(아시아문화기술실증센터 운영기반구축)",
-      "dday": 21,
+      "dday": 20,
       "region": "문화",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2722,7 +2139,7 @@
     {
       "id": "PBLN_000000000127812",
       "title": "미래자동차 부품 전문기업 지정 신청 공고",
-      "dday": 21,
+      "dday": 20,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2733,7 +2150,7 @@
     {
       "id": "PBLN_000000000128186",
       "title": "[경남] 합천군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "6억원",
       "target": "창업벤처",
@@ -2744,7 +2161,7 @@
     {
       "id": "PBLN_000000000128178",
       "title": "[경남] 고성군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "6억원",
       "target": "창업벤처",
@@ -2755,7 +2172,7 @@
     {
       "id": "PBLN_000000000128177",
       "title": "[경남] 함안군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "6억원",
       "target": "창업벤처",
@@ -2766,7 +2183,7 @@
     {
       "id": "PBLN_000000000128130",
       "title": "[경남] 남해군 2027년 청년 창업농 맞춤형 지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2777,7 +2194,7 @@
     {
       "id": "PBLN_000000000128120",
       "title": "[경남] 거제시 2027년 청년 창업농 맞춤형 지원사업 대상자 모집 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2788,7 +2205,7 @@
     {
       "id": "PBLN_000000000128118",
       "title": "[경남] 밀양시 2027년 청년창업농 맞춤형지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2799,7 +2216,7 @@
     {
       "id": "PBLN_000000000128116",
       "title": "[경남] 산청군 2027년 청년창업농 맞춤형 지원사업 신청 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2810,7 +2227,7 @@
     {
       "id": "PBLN_000000000127992",
       "title": "2027년 정보통신 및 정보문화 유공 정부포상 계획 공고",
-      "dday": 22,
+      "dday": 21,
       "region": "과학",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2821,7 +2238,7 @@
     {
       "id": "PBLN_000000000128140",
       "title": "2026년 1차 베트남 글로벌 로봇센터(GRC) 구축사업 지원과제 모집 공고",
-      "dday": 24,
+      "dday": 23,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2832,7 +2249,7 @@
     {
       "id": "PBLN_000000000127849",
       "title": "2027년 제1회 신기술(NET)지정 신규신청(200대 전략품목 포함) 및 유효기간 연장신청 접수 공고",
-      "dday": 24,
+      "dday": 23,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2843,7 +2260,7 @@
     {
       "id": "PBLN_000000000127823",
       "title": "[충남] 부여군 2027년 유기농업자재 지원사업 대상자 모집 공고",
-      "dday": 24,
+      "dday": 23,
       "region": "충남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2854,7 +2271,7 @@
     {
       "id": "PBLN_000000000127777",
       "title": "[경남] 산청군 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 24,
+      "dday": 23,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2863,9 +2280,20 @@
       "createdAt": "2026-11-09 13:21:48"
     },
     {
+      "id": "PBLN_000000000128206",
+      "title": "[충북] 2026년 AX 수준진단ㆍ컨설팅 수요기업 수시 모집 공고",
+      "dday": 24,
+      "region": "충북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-11-30 ~ 2026-12-25",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128206",
+      "createdAt": "2026-12-01 09:53:41"
+    },
+    {
       "id": "PBLN_000000000127806",
       "title": "2027년 자동차ㆍ조선산업 발전 유공(자동차산업) 포상 공고",
-      "dday": 25,
+      "dday": 24,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2876,7 +2304,7 @@
     {
       "id": "PBLN_000000000126930",
       "title": "2027년 한국표준과학연구원(KRISS) 기술홈닥터 지원사업 참여기업 모집 공고",
-      "dday": 25,
+      "dday": 24,
       "region": "과학",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2887,7 +2315,7 @@
     {
       "id": "PBLN_000000000127967",
       "title": "[경남] 밀양시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 28,
+      "dday": 27,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2898,7 +2326,7 @@
     {
       "id": "PBLN_000000000127783",
       "title": "[경남] 합천군 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 28,
+      "dday": 27,
       "region": "경남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2907,9 +2335,31 @@
       "createdAt": "2026-11-09 13:36:59"
     },
     {
+      "id": "PBLN_000000000128212",
+      "title": "2027년 Central Market HㆍEㆍB 입점 지원 사업 공고",
+      "dday": 30,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-12-01 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128212",
+      "createdAt": "2026-12-01 10:58:44"
+    },
+    {
+      "id": "PBLN_000000000128211",
+      "title": "2026년 5차 동물세포기반 백신 공공 CDMO 전략적 육성 및 바이오텍 생산지원 사업 수혜기업 모집 공고",
+      "dday": 30,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-12-01 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128211",
+      "createdAt": "2026-12-01 10:35:03"
+    },
+    {
       "id": "PBLN_000000000128169",
       "title": "[경기] 화성시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2920,7 +2370,7 @@
     {
       "id": "PBLN_000000000128137",
       "title": "2026년 창업도시 프로젝트 친환경ㆍ에너지 분야 기술지원 및 장비ㆍSW 지원 프로그램 참여기업 모집 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -2931,7 +2381,7 @@
     {
       "id": "PBLN_000000000128025",
       "title": "[경기] 하남시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2942,7 +2392,7 @@
     {
       "id": "PBLN_000000000128019",
       "title": "[인천] 강화군 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "인천",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2953,7 +2403,7 @@
     {
       "id": "PBLN_000000000127962",
       "title": "[대구] 2026년 기업집적지 현장캠퍼스 운영(디지털전환) 맞춤개발 프로젝트  기업 추가 모집 공고(지역성장 인재양성체계(앵커)사업)",
-      "dday": 31,
+      "dday": 30,
       "region": "대구",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2964,7 +2414,7 @@
     {
       "id": "PBLN_000000000127899",
       "title": "[경기] 양주시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2975,7 +2425,7 @@
     {
       "id": "PBLN_000000000127842",
       "title": "[전북] 순창군 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "전북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2986,7 +2436,7 @@
     {
       "id": "PBLN_000000000127789",
       "title": "[경북] 예천군 2027년 유기농업자재 지원사업 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -2997,7 +2447,7 @@
     {
       "id": "PBLN_000000000127784",
       "title": "[경북] 상주시 2027년 유기농업자재지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3008,7 +2458,7 @@
     {
       "id": "PBLN_000000000127778",
       "title": "[경북] 포항시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3019,7 +2469,7 @@
     {
       "id": "PBLN_000000000127762",
       "title": "[대전] 사회연대경제 청년 일경험사업 시범사업 4차 참여기업 추가 모집 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "행정",
       "amount": "지원금 있음",
       "target": "사회적기업",
@@ -3030,7 +2480,7 @@
     {
       "id": "PBLN_000000000127749",
       "title": "가명정보 전문가 활용 지원 모집 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "개인",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3041,7 +2491,7 @@
     {
       "id": "PBLN_000000000127746",
       "title": "[세종] 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "세종",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3052,7 +2502,7 @@
     {
       "id": "PBLN_000000000127686",
       "title": "[경기] 남양주시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3063,7 +2513,7 @@
     {
       "id": "PBLN_000000000127685",
       "title": "[경기] 안산시 2027년 유기농업자재 지원사업 신청 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3074,7 +2524,7 @@
     {
       "id": "PBLN_000000000127669",
       "title": "2027년 충북 청년농업인 스마트팜 창업 지원사업 공모",
-      "dday": 31,
+      "dday": 30,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "창업벤처",
@@ -3085,7 +2535,7 @@
     {
       "id": "PBLN_000000000127174",
       "title": "[경기] 포천시 2026년 사물인터넷(IoT) 측정기기 부착 지원사업 수정 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경기",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3096,7 +2546,7 @@
     {
       "id": "PBLN_000000000126910",
       "title": "AI기반 슬립테크 국제협력 실증 확산 지원사업 기업지원 공고(국제공인시험 지원)",
-      "dday": 31,
+      "dday": 30,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3107,7 +2557,7 @@
     {
       "id": "PBLN_000000000126743",
       "title": "2026년 하반기 인천 단체관광객 유치 인센티브제 운영 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "인천",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3118,7 +2568,7 @@
     {
       "id": "PBLN_000000000126438",
       "title": "[경북] 2026년 중대재해 예방 사각지대 해소 지원사업 참여기업 모집 변경 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "경북",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3129,7 +2579,7 @@
     {
       "id": "PBLN_000000000126343",
       "title": "2026년 3차 물리ㆍ화학적 시험평가인증 지원사업 공고(메카노바이오활성소재 혁신의료기기 실증 기반구축)",
-      "dday": 31,
+      "dday": 30,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3140,7 +2590,7 @@
     {
       "id": "PBLN_000000000126273",
       "title": "[전남광주] 곡성군 2026년 4차 신중년 희망일자리 장려금 지원사업 참여기업 모집 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "전남",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3151,7 +2601,7 @@
     {
       "id": "PBLN_000000000126265",
       "title": "대한상공회의소 무료 경영상담 지원사업 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "서울",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3162,7 +2612,7 @@
     {
       "id": "PBLN_000000000126100",
       "title": "2026년 3차 서울테크노파크 수요기술조사사업 참여기업 모집 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "서울",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3173,7 +2623,7 @@
     {
       "id": "PBLN_000000000125893",
       "title": "[제주] 소상공인 민생회복 대출안심보험 지원사업 공고",
-      "dday": 31,
+      "dday": 30,
       "region": "제주",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -3182,9 +2632,97 @@
       "createdAt": "2026-08-28 09:26:03"
     },
     {
+      "id": "PBLN_000000000125680",
+      "title": "[경기] 2026년 2차 중소기업육성자금 융자지원계획 변경 공고",
+      "dday": 30,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-09-01 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125680",
+      "createdAt": "2026-08-21 13:23:02"
+    },
+    {
+      "id": "PBLN_000000000125569",
+      "title": "2026년 산업재해예방시설자금 융자금 지원사업 수정 공고",
+      "dday": 30,
+      "region": "고용",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-08-11 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125569",
+      "createdAt": "2026-08-19 11:13:04"
+    },
+    {
+      "id": "PBLN_000000000125511",
+      "title": "[서울] 종로구 2026년 소상공인 라이브커머스 지원사업 참여자 모집 재공고",
+      "dday": 30,
+      "region": "서울",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "2026-08-12 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125511",
+      "createdAt": "2026-08-18 10:23:36"
+    },
+    {
+      "id": "PBLN_000000000125357",
+      "title": "[부산] 2026년 식품ㆍ화장품 중국 안심수출 지원사업 모집 공고",
+      "dday": 30,
+      "region": "부산",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-03-20 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125357",
+      "createdAt": "2026-08-12 09:48:17"
+    },
+    {
+      "id": "PBLN_000000000125356",
+      "title": "[부산] 2026년 수출원스톱센터 수출애로 컨설팅 지원사업 공고",
+      "dday": 30,
+      "region": "부산",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-04-22 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125356",
+      "createdAt": "2026-08-12 09:36:19"
+    },
+    {
+      "id": "PBLN_000000000124917",
+      "title": "[대전] 2026년 하반기 중소기업 구매조건 생산지원자금 지원 공고",
+      "dday": 30,
+      "region": "대전",
+      "amount": "5억원",
+      "target": "중소기업",
+      "deadline": "2026-07-27 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124917",
+      "createdAt": "2026-07-30 13:04:44"
+    },
+    {
+      "id": "PBLN_000000000124915",
+      "title": "[대전] 2026년 하반기 중소기업 창업 및 경쟁력강화사업자금 지원 공고",
+      "dday": 30,
+      "region": "대전",
+      "amount": "15억원",
+      "target": "중소기업",
+      "deadline": "2026-07-27 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124915",
+      "createdAt": "2026-07-30 13:01:30"
+    },
+    {
+      "id": "PBLN_000000000124859",
+      "title": "[경북] 2026년 미래자동차 탑승자 중심 편의부품 평가 기반구축 1차년도 기업지원 수혜기업 모집 공고",
+      "dday": 30,
+      "region": "경북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "2026-07-23 ~ 2026-12-31",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124859",
+      "createdAt": "2026-07-29 13:02:30"
+    },
+    {
       "id": "PBLN_000000000128085",
       "title": "2027년 스마트공장 구축지원사업 모집 공고",
-      "dday": 37,
+      "dday": 36,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3195,7 +2733,7 @@
     {
       "id": "PBLN_000000000127941",
       "title": "2027년 춘계(27 F/W) 서울패션위크 트레이드쇼 기업관 모집 공고",
-      "dday": 43,
+      "dday": 42,
       "region": "서울",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3206,7 +2744,7 @@
     {
       "id": "PBLN_000000000126715",
       "title": "2026년 산업기술국제협력(양자-스페인) 접수 공고",
-      "dday": 59,
+      "dday": 58,
       "region": "산업",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3217,7 +2755,7 @@
     {
       "id": "PBLN_000000000128143",
       "title": "2026년 한-스페인 에너지국제공동연구사업 신규지원대상 연구개발과제 공고",
-      "dday": 64,
+      "dday": 63,
       "region": "기후",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3228,7 +2766,7 @@
     {
       "id": "PBLN_000000000125997",
       "title": "2026년 중소기업제품 전용판매장(면세장) 참여기업 모집 공고",
-      "dday": 212,
+      "dday": 211,
       "region": "전국",
       "amount": "지원금 있음",
       "target": "중소기업",
@@ -3239,7 +2777,7 @@
     {
       "id": "PBLN_000000000126059",
       "title": "[충북] 2026년 충북소상공인지원센터 소상공인 상생보험 지원사업 참여자 모집 공고",
-      "dday": 274,
+      "dday": 273,
       "region": "충북",
       "amount": "지원금 있음",
       "target": "소상공인",
@@ -3250,13 +2788,46 @@
     {
       "id": "PBLN_000000000127492",
       "title": "[경기] 화성시 2026년 안전-Up 현장개선 지원사업 모집 연장 공고",
-      "dday": 365,
+      "dday": 364,
       "region": "경기",
       "amount": "최대 100만원",
       "target": "중소기업",
       "deadline": "2026-10-26 ~ 2027-11-30",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127492",
       "createdAt": "2026-10-27 11:27:33"
+    },
+    {
+      "id": "PBLN_000000000128216",
+      "title": "[강원] 횡성군 2026년 중소기업 특례보증 지원 변경 공고",
+      "dday": 999,
+      "region": "강원",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128216",
+      "createdAt": "2026-12-01 12:28:54"
+    },
+    {
+      "id": "PBLN_000000000128208",
+      "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 변경 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "5천만원",
+      "target": "창업벤처",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128208",
+      "createdAt": "2026-12-01 10:03:27"
+    },
+    {
+      "id": "PBLN_000000000128202",
+      "title": "[인천] 2026년 연구장비 공동활용 지원사업 모집 연장 공고",
+      "dday": 999,
+      "region": "인천",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000128202",
+      "createdAt": "2026-12-01 09:21:15"
     },
     {
       "id": "PBLN_000000000128199",
@@ -3435,17 +3006,6 @@
       "createdAt": "2026-11-19 10:14:06"
     },
     {
-      "id": "PBLN_000000000127989",
-      "title": "2026년 경북 우체국쇼핑 소담스퀘어 경북 특별관 참가 지원 사업 참여 소상공인 모집 공고",
-      "dday": 999,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "소상공인",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127989",
-      "createdAt": "2026-11-18 10:21:26"
-    },
-    {
       "id": "PBLN_000000000127988",
       "title": "[강원] 2026년 ICT 중소기업 정보보호 지원사업 수요기업 모집 재공고",
       "dday": 999,
@@ -3490,28 +3050,6 @@
       "createdAt": "2026-11-13 13:21:39"
     },
     {
-      "id": "PBLN_000000000127891",
-      "title": "[인천] 2026년 2차 수출기업 물류비 지원사업 공고",
-      "dday": 999,
-      "region": "인천",
-      "amount": "최대 100만원",
-      "target": "중소기업",
-      "deadline": "선착순 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127891",
-      "createdAt": "2026-11-12 11:16:32"
-    },
-    {
-      "id": "PBLN_000000000127890",
-      "title": "[인천] 동구ㆍ검단구ㆍ강화군 2026년 3차 국내외 권리화 지원사업 모집 공고",
-      "dday": 999,
-      "region": "인천",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127890",
-      "createdAt": "2026-11-12 10:59:13"
-    },
-    {
       "id": "PBLN_000000000127870",
       "title": "[경기] 안산시 2026년 국가기술거래플랫폼 기술코칭 참여기업 추가모집 공고",
       "dday": 999,
@@ -3545,17 +3083,6 @@
       "createdAt": "2026-11-11 13:40:34"
     },
     {
-      "id": "PBLN_000000000127847",
-      "title": "[전북] 2026년 ICT 중소기업 정보보호 지원 사업 전북지역 기업 모집 공고",
-      "dday": 999,
-      "region": "전북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127847",
-      "createdAt": "2026-11-11 10:03:19"
-    },
-    {
       "id": "PBLN_000000000127845",
       "title": "2026년 소상공인 법률ㆍ노무 현장 상담 지원사업 모집 공고",
       "dday": 999,
@@ -3587,17 +3114,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127809",
       "createdAt": "2026-11-10 10:56:51"
-    },
-    {
-      "id": "PBLN_000000000127808",
-      "title": "2026년 2차 권역별 선도서점 육성 사업 컨설팅(경영ㆍ마케팅ㆍ디지털) 참여서점 추가 모집 공고",
-      "dday": 999,
-      "region": "문화",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "지원분야별 상이",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127808",
-      "createdAt": "2026-11-10 10:46:00"
     },
     {
       "id": "PBLN_000000000127805",
@@ -3710,39 +3226,6 @@
       "createdAt": "2026-11-04 10:32:16"
     },
     {
-      "id": "PBLN_000000000127659",
-      "title": "[경기] 화성시 2026년 음식점 주방 청소 비용 지원사업 대상업소 추가모집 기간연장 공고",
-      "dday": 999,
-      "region": "경기",
-      "amount": "최대 70만원",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127659",
-      "createdAt": "2026-11-03 13:24:48"
-    },
-    {
-      "id": "PBLN_000000000127636",
-      "title": "[부산] 2026년 5차 고위험산업 사각지대 집중관리사업(안전보호구 지원) 추가모집 공고",
-      "dday": 999,
-      "region": "부산",
-      "amount": "10만원",
-      "target": "중소기업",
-      "deadline": "선착순 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127636",
-      "createdAt": "2026-11-03 09:39:25"
-    },
-    {
-      "id": "PBLN_000000000127633",
-      "title": "[경북] 포항시 2026년 철강산업 전환성장을 위한 사업재편 컨설팅 지원사업 지원기업(수요기업) 수시 모집 공고",
-      "dday": 999,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127633",
-      "createdAt": "2026-11-03 09:19:42"
-    },
-    {
       "id": "PBLN_000000000127589",
       "title": "2027년 스마트 제조혁신 지원사업 통합 공고",
       "dday": 999,
@@ -3776,17 +3259,6 @@
       "createdAt": "2026-10-29 14:12:54"
     },
     {
-      "id": "PBLN_000000000127551",
-      "title": "[세종] 2026년 중소기업 정보보호 지원사업 수요기업 모집 상시 공고",
-      "dday": 999,
-      "region": "과학",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127551",
-      "createdAt": "2026-10-29 11:12:40"
-    },
-    {
       "id": "PBLN_000000000127549",
       "title": "[경남] 스타트업 원스톱 지원센터 참여기업 모집 공고",
       "dday": 999,
@@ -3807,17 +3279,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127545",
       "createdAt": "2026-10-29 10:08:30"
-    },
-    {
-      "id": "PBLN_000000000127538",
-      "title": "[전남광주] 무안군 2026년 업소용 음식물류 폐기물 감량기 설치지원 시범사업 모집 공고",
-      "dday": 999,
-      "region": "전남",
-      "amount": "최대 2,000만원",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127538",
-      "createdAt": "2026-10-29 09:37:41"
     },
     {
       "id": "PBLN_000000000127528",
@@ -3983,17 +3444,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127421",
       "createdAt": "2026-10-23 10:28:47"
-    },
-    {
-      "id": "PBLN_000000000127418",
-      "title": "2026년 분산에너지 국제인증 지원사업 수정(지원기간 및 범위 등) 공고",
-      "dday": 999,
-      "region": "기후",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "상시 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000127418",
-      "createdAt": "2026-10-23 09:53:44"
     },
     {
       "id": "PBLN_000000000127399",
@@ -4315,17 +3765,6 @@
       "createdAt": "2026-10-06 09:55:29"
     },
     {
-      "id": "PBLN_000000000126963",
-      "title": "의료기기ㆍ바이오 부품ㆍ모듈 인증시험 기술지원 참여기업 모집 수정 공고(AIㆍ빅데이터 기반 의료ㆍ바이오 첨단기기 연구제조센터 구축)",
-      "dday": 999,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126963",
-      "createdAt": "2026-10-02 11:16:11"
-    },
-    {
       "id": "PBLN_000000000126961",
       "title": "[경북] 2026년 소상공인 상생보험(대출안심보험) 지원사업 가입 희망자 모집 연장 공고",
       "dday": 999,
@@ -4357,17 +3796,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126944",
       "createdAt": "2026-10-01 14:22:05"
-    },
-    {
-      "id": "PBLN_000000000126943",
-      "title": "[경기] 평택시 청년창업 특례보증 및 이차보전 지원 수정 공고",
-      "dday": 999,
-      "region": "경기",
-      "amount": "5천만원",
-      "target": "창업벤처",
-      "deadline": "상시 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126943",
-      "createdAt": "2026-10-01 14:15:58"
     },
     {
       "id": "PBLN_000000000126941",
@@ -4436,17 +3864,6 @@
       "createdAt": "2026-09-30 10:43:54"
     },
     {
-      "id": "PBLN_000000000126874",
-      "title": "[전남광주] 2026년 식품ㆍ화장품 중국 안심수출 지원사업 모집 공고",
-      "dday": 999,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126874",
-      "createdAt": "2026-09-30 10:17:34"
-    },
-    {
       "id": "PBLN_000000000126854",
       "title": "[경북] 2026년 경북형 사회적경제 맞춤형 컨설팅 상시 모집 공고",
       "dday": 999,
@@ -4500,17 +3917,6 @@
       "deadline": "모집 완료시",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126831",
       "createdAt": "2026-09-29 10:24:10"
-    },
-    {
-      "id": "PBLN_000000000126825",
-      "title": "[부산] 2026년 스마트공장 사전사후 컨설팅사업 공고",
-      "dday": 999,
-      "region": "부산",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126825",
-      "createdAt": "2026-09-29 09:44:03"
     },
     {
       "id": "PBLN_000000000126822",
@@ -4612,17 +4018,6 @@
       "createdAt": "2026-09-23 11:17:01"
     },
     {
-      "id": "PBLN_000000000126754",
-      "title": "[대전] 2026년 중소기업 정보보호 지원 사업 수요기업 모집 공고",
-      "dday": 999,
-      "region": "과학",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126754",
-      "createdAt": "2026-09-23 11:00:14"
-    },
-    {
       "id": "PBLN_000000000126739",
       "title": "[경북] 2026년 상인ㆍ소상공인 AI코칭 지원사업 참여자 모집 변경 공고",
       "dday": 999,
@@ -4711,28 +4106,6 @@
       "createdAt": "2026-09-21 14:19:38"
     },
     {
-      "id": "PBLN_000000000126679",
-      "title": "[경북] 청송군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 변경 공고",
-      "dday": 999,
-      "region": "경북",
-      "amount": "지원금 있음",
-      "target": "소상공인",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126679",
-      "createdAt": "2026-09-21 13:45:11"
-    },
-    {
-      "id": "PBLN_000000000126667",
-      "title": "2026년 헬스케어 제품 멀티모달형 AI 플랫폼 기반 구축 사업(IR 투자유치 역량강화) 기업 모집 공고(바이오산업 개방형 상태계 조성 촉진 사업)",
-      "dday": 999,
-      "region": "산업",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "상시 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126667",
-      "createdAt": "2026-09-21 13:12:20"
-    },
-    {
       "id": "PBLN_000000000126662",
       "title": "[충북] 충주시 2026년 2차 소상공인 이자비용 지원사업 공고",
       "dday": 999,
@@ -4766,17 +4139,6 @@
       "createdAt": "2026-09-18 13:59:45"
     },
     {
-      "id": "PBLN_000000000126634",
-      "title": "[경북] 영양군 2026년 소상공인 카드수수료 지원사업 참여점포 모집 수정 공고",
-      "dday": 999,
-      "region": "경북",
-      "amount": "최대 40만원",
-      "target": "소상공인",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126634",
-      "createdAt": "2026-09-18 13:27:54"
-    },
-    {
       "id": "PBLN_000000000126626",
       "title": "[부산] 2026년 2차 기계-부품산업 수출활성화 지원사업 高유가 대응 수출입 물류비 지원사업 공고",
       "dday": 999,
@@ -4808,17 +4170,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126617",
       "createdAt": "2026-09-18 11:08:42"
-    },
-    {
-      "id": "PBLN_000000000126610",
-      "title": "[충남] 2026년 충남형 계약학과 우수기업 발굴 지원 협의체 참여기업 모집 공고",
-      "dday": 999,
-      "region": "교육",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "상시 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126610",
-      "createdAt": "2026-09-18 10:21:25"
     },
     {
       "id": "PBLN_000000000126607",
@@ -4975,17 +4326,6 @@
       "createdAt": "2026-09-15 13:54:04"
     },
     {
-      "id": "PBLN_000000000126492",
-      "title": "[서울] 서대문구 2026년 청년창업기업 및 사회연대경제기업 수시 전문상담 경영컨설팅 신청 기업 모집 공고",
-      "dday": 999,
-      "region": "서울",
-      "amount": "지원금 있음",
-      "target": "창업벤처",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126492",
-      "createdAt": "2026-09-15 13:48:02"
-    },
-    {
       "id": "PBLN_000000000126473",
       "title": "[전남광주] 2026년 4차 사회연대경제 청년 일경험사업 시범사업 참여기업 모집 공고",
       "dday": 999,
@@ -4995,17 +4335,6 @@
       "deadline": "모집 마감시",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126473",
       "createdAt": "2026-09-15 10:54:05"
-    },
-    {
-      "id": "PBLN_000000000126464",
-      "title": "[전남광주] 2026년 소상공인 IP출원(상표출원) 지원사업 소상공인 수혜자 모집 공고",
-      "dday": 999,
-      "region": "전남",
-      "amount": "지원금 있음",
-      "target": "소상공인",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126464",
-      "createdAt": "2026-09-15 09:51:14"
     },
     {
       "id": "PBLN_000000000126423",
@@ -5149,17 +4478,6 @@
       "deadline": "예산 소진시까지",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126263",
       "createdAt": "2026-09-08 10:53:12"
-    },
-    {
-      "id": "PBLN_000000000126233",
-      "title": "[강원] 2026년 강원특별자치도-신세계백화점 공동 특판행사 참가기업 모집 공고",
-      "dday": 999,
-      "region": "강원",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "모집 마감시",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126233",
-      "createdAt": "2026-09-07 13:49:16"
     },
     {
       "id": "PBLN_000000000126232",
@@ -5327,17 +4645,6 @@
       "createdAt": "2026-09-03 13:39:51"
     },
     {
-      "id": "PBLN_000000000126109",
-      "title": "[전북] 2026년 AI융합 지능형 농업 생태계 구축 사업 인공지능 기술고도화 지원사업 상시모집 공고",
-      "dday": 999,
-      "region": "과학",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "상시 접수",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126109",
-      "createdAt": "2026-09-03 10:34:28"
-    },
-    {
       "id": "PBLN_000000000126101",
       "title": "2026년 중문 브랜드네이밍 지원사업 참여기업 모집 공고",
       "dday": 999,
@@ -5358,17 +4665,6 @@
       "deadline": "상시 접수",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126098",
       "createdAt": "2026-09-03 09:44:12"
-    },
-    {
-      "id": "PBLN_000000000126086",
-      "title": "[전북] 장수군 2026년 3차 기업상생 일자리 창출 지원사업(고용환경 개선사업) 모집 공고(지역ㆍ산업맞춤형 일자리사업(자율계정))",
-      "dday": 999,
-      "region": "전북",
-      "amount": "지원금 있음",
-      "target": "중소기업",
-      "deadline": "예산 소진시까지",
-      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000126086",
-      "createdAt": "2026-09-02 14:17:15"
     },
     {
       "id": "PBLN_000000000126085",
@@ -5501,6 +4797,710 @@
       "deadline": "상시 접수",
       "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125916",
       "createdAt": "2026-08-28 13:16:57"
+    },
+    {
+      "id": "PBLN_000000000125890",
+      "title": "[울산] 2026년 소상공인 온라인 판로ㆍ마케팅 지원 사업 공고",
+      "dday": 999,
+      "region": "울산",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125890",
+      "createdAt": "2026-08-27 14:56:04"
+    },
+    {
+      "id": "PBLN_000000000125866",
+      "title": "2026년 여수시 단체관광객 유치 인센티브 지원 계획 변경 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125866",
+      "createdAt": "2026-08-27 13:28:44"
+    },
+    {
+      "id": "PBLN_000000000125856",
+      "title": "[세종] 2026년 2차 중소기업육성자금 지원계획 변경 공고",
+      "dday": 999,
+      "region": "세종",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125856",
+      "createdAt": "2026-08-27 10:48:43"
+    },
+    {
+      "id": "PBLN_000000000125847",
+      "title": "[전북] 2026년 식품기업 창업프로그램 지원사업 스마트 푸드테크 LAB 현장애로 해결 자문 프로그램 참여기업 모집 공고",
+      "dday": 999,
+      "region": "전북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125847",
+      "createdAt": "2026-08-26 14:57:17"
+    },
+    {
+      "id": "PBLN_000000000125838",
+      "title": "[대구] QR 다국어 메뉴판 제작사업 참여 사업체 모집 공고",
+      "dday": 999,
+      "region": "대구",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 완료시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125838",
+      "createdAt": "2026-08-26 14:14:19"
+    },
+    {
+      "id": "PBLN_000000000125831",
+      "title": "[대구] 2026년 스타기업 육성사업 R&D 과제 발굴 및 기획 지원 공고",
+      "dday": 999,
+      "region": "대구",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125831",
+      "createdAt": "2026-08-26 13:46:40"
+    },
+    {
+      "id": "PBLN_000000000125810",
+      "title": "[서울] 강남구 2026년 청년일자리도약장려금 참여기업 모집 공고(하이테커 강남지사)",
+      "dday": 999,
+      "region": "고용",
+      "amount": "720만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125810",
+      "createdAt": "2026-08-26 10:06:52"
+    },
+    {
+      "id": "PBLN_000000000125805",
+      "title": "[전남광주] 2026년 사회연대경제 서비스체험 페어 참여기업 모집 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "사회적기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125805",
+      "createdAt": "2026-08-25 14:24:24"
+    },
+    {
+      "id": "PBLN_000000000125803",
+      "title": "[전북] 진안군 2026년 하반기 착한가격업소 신규 모집 공고",
+      "dday": 999,
+      "region": "전북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 마감시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125803",
+      "createdAt": "2026-08-25 14:21:15"
+    },
+    {
+      "id": "PBLN_000000000125778",
+      "title": "2026년 미래모빌리티 인지부품 기능안전 시험지원 기반구축사업 기술서비스 수혜기업 모집 공고",
+      "dday": 999,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125778",
+      "createdAt": "2026-08-25 11:36:55"
+    },
+    {
+      "id": "PBLN_000000000125775",
+      "title": "[전북] 2026년 3차 인공지능 전환 도입 컨설팅 지원사업 수시 모집 공고(AX실증산단 구축사업)",
+      "dday": 999,
+      "region": "전북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "수시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125775",
+      "createdAt": "2026-08-25 11:19:05"
+    },
+    {
+      "id": "PBLN_000000000125770",
+      "title": "[경남] 함양군 2026년 3차 소규모 창업자 초기 창업자금 지원 사업 모집 공고",
+      "dday": 999,
+      "region": "경남",
+      "amount": "최대 1,000만원",
+      "target": "창업벤처",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125770",
+      "createdAt": "2026-08-25 11:04:32"
+    },
+    {
+      "id": "PBLN_000000000125738",
+      "title": "[경남] 창녕군 2026년 3차 중소기업 근로자 기숙사 임차료 지원사업 시행 공고",
+      "dday": 999,
+      "region": "경남",
+      "amount": "최대 30만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125738",
+      "createdAt": "2026-08-24 14:12:40"
+    },
+    {
+      "id": "PBLN_000000000125737",
+      "title": "[제주] 소상공인 저금리 대환대출 특별보증 한시적 이차보전금 지원 공고",
+      "dday": 999,
+      "region": "제주",
+      "amount": "최대 1천만원",
+      "target": "소상공인",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125737",
+      "createdAt": "2026-08-24 14:10:48"
+    },
+    {
+      "id": "PBLN_000000000125707",
+      "title": "[충남ㆍ충북ㆍ대전ㆍ세종] 2026년 중소기업 AI훈련확산센터 참여기업 모집 공고",
+      "dday": 999,
+      "region": "고용",
+      "amount": "최대 783만원",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125707",
+      "createdAt": "2026-08-24 10:35:07"
+    },
+    {
+      "id": "PBLN_000000000125699",
+      "title": "[전남광주] 2026년 2차 우수 소상공인 기획전 참여 업체 모집 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125699",
+      "createdAt": "2026-08-24 09:29:23"
+    },
+    {
+      "id": "PBLN_000000000125650",
+      "title": "[인천] 인천형 특별 경영안전자금 지원사업 NH농협은행 협업 자금 추가 지원 변경 공고",
+      "dday": 999,
+      "region": "인천",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125650",
+      "createdAt": "2026-08-21 09:41:46"
+    },
+    {
+      "id": "PBLN_000000000125649",
+      "title": "[인천] 인천형 특별 경영안전자금 지원사업 하나은행 협업 자금 지원 변경 공고",
+      "dday": 999,
+      "region": "인천",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125649",
+      "createdAt": "2026-08-21 09:38:57"
+    },
+    {
+      "id": "PBLN_000000000125634",
+      "title": "[강원] 2026년 지역 여성 창업기업 초기물품 지원사업 참여기업 모집 정정 공고",
+      "dday": 999,
+      "region": "강원",
+      "amount": "지원금 있음",
+      "target": "여성기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125634",
+      "createdAt": "2026-08-20 13:44:40"
+    },
+    {
+      "id": "PBLN_000000000125627",
+      "title": "[경기] 안양시 2026년 2차 소규모 사업장 사물인터넷(IoT) 설치 지원사업 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125627",
+      "createdAt": "2026-08-20 13:21:56"
+    },
+    {
+      "id": "PBLN_000000000125621",
+      "title": "[대구] 2026년 기업 성장단계별 맞춤형 기술 지원사업 (Track-1) 과제 기업 모집 공고(대구형 R&D 전주기 지원체계 구축)",
+      "dday": 999,
+      "region": "대구",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125621",
+      "createdAt": "2026-08-20 11:11:11"
+    },
+    {
+      "id": "PBLN_000000000125618",
+      "title": "[경북] 경주시 2026년 두바이 자동차부품전(Automechanika Dubai) 공동관 참가기업 추가 모집 공고",
+      "dday": 999,
+      "region": "경북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125618",
+      "createdAt": "2026-08-20 11:07:53"
+    },
+    {
+      "id": "PBLN_000000000125592",
+      "title": "2026년 하반기 완도군 단체관광객 유치 여행사 인센티브 지원계획 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125592",
+      "createdAt": "2026-08-19 14:06:54"
+    },
+    {
+      "id": "PBLN_000000000125582",
+      "title": "[전남광주] 2026년 해외지사화 지원사업 참여기업 모집 공고 ",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125582",
+      "createdAt": "2026-08-19 13:44:43"
+    },
+    {
+      "id": "PBLN_000000000125567",
+      "title": "2026년 2차 안전동행 지원사업 수정 공고",
+      "dday": 999,
+      "region": "고용",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125567",
+      "createdAt": "2026-08-19 10:59:12"
+    },
+    {
+      "id": "PBLN_000000000125563",
+      "title": "2026년 3차 안전일터 조성지원 사업 수정 공고",
+      "dday": 999,
+      "region": "고용",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "세부사업별 상이",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125563",
+      "createdAt": "2026-08-19 10:42:33"
+    },
+    {
+      "id": "PBLN_000000000125562",
+      "title": "미래자동차 소음저감 기술 평가 기반구축 지원사업 기업 모집 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125562",
+      "createdAt": "2026-08-19 10:29:22"
+    },
+    {
+      "id": "PBLN_000000000125560",
+      "title": "[서울] 서초구 2026년 소상공인 대상 AI 홍보 컨텐츠 제작지원 신청자 모집 공고",
+      "dday": 999,
+      "region": "서울",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125560",
+      "createdAt": "2026-08-19 10:19:02"
+    },
+    {
+      "id": "PBLN_000000000125499",
+      "title": "[서울] 용산구 이태원 1ㆍ2동 대상 특별 중소기업육성기금 융자지원계획 공고",
+      "dday": 999,
+      "region": "서울",
+      "amount": "3억원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125499",
+      "createdAt": "2026-08-18 09:31:08"
+    },
+    {
+      "id": "PBLN_000000000125496",
+      "title": "[제주] 제주우수제품품질인증(JQ) 인증기업 시험성적서 비용 지원 참여기업 모집 공고",
+      "dday": 999,
+      "region": "제주",
+      "amount": "최대 100만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125496",
+      "createdAt": "2026-08-14 14:54:32"
+    },
+    {
+      "id": "PBLN_000000000125471",
+      "title": "[부산] 맞춤형 AllSET 컨설팅 참가기업 모집 공고",
+      "dday": 999,
+      "region": "교육",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125471",
+      "createdAt": "2026-08-14 11:26:53"
+    },
+    {
+      "id": "PBLN_000000000125411",
+      "title": "[강원] 양양군 2026년 2차 소상공인 특례보증수수료 지원사업 공고",
+      "dday": 999,
+      "region": "강원",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125411",
+      "createdAt": "2026-08-13 10:08:27"
+    },
+    {
+      "id": "PBLN_000000000125410",
+      "title": "[강원] 양양군 2026년 2차 소상공인 특례보증 지원사업 공고",
+      "dday": 999,
+      "region": "강원",
+      "amount": "5천만원",
+      "target": "소상공인",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125410",
+      "createdAt": "2026-08-13 10:07:35"
+    },
+    {
+      "id": "PBLN_000000000125352",
+      "title": "[경남] 2026년 하반기 식품진흥기금 융자금 지원계획 공고",
+      "dday": 999,
+      "region": "경남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125352",
+      "createdAt": "2026-08-11 14:56:33"
+    },
+    {
+      "id": "PBLN_000000000125345",
+      "title": "[전남광주] 2026년 전남형 신중년 사회연대경제 노동통합 모델 구축사업 참여기업 상시 모집 공고",
+      "dday": 999,
+      "region": "고용",
+      "amount": "23만원",
+      "target": "사회적기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125345",
+      "createdAt": "2026-08-11 14:23:41"
+    },
+    {
+      "id": "PBLN_000000000125339",
+      "title": "2026년 고신뢰 반도체 상용화를 위한 검증ㆍ확인 지원사업 기업 지원 프로그램 모집 공고",
+      "dday": 999,
+      "region": "산업",
+      "amount": "최대 2,000만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125339",
+      "createdAt": "2026-08-11 13:56:00"
+    },
+    {
+      "id": "PBLN_000000000125335",
+      "title": "[제주] 2026년 중소기업육성자금 융자지원계획 변경 공고",
+      "dday": 999,
+      "region": "제주",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125335",
+      "createdAt": "2026-08-11 13:45:56"
+    },
+    {
+      "id": "PBLN_000000000125303",
+      "title": "[경기] 2026년 친환경차 전환 진단 컨설팅 참여기업 모집 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125303",
+      "createdAt": "2026-08-11 09:41:37"
+    },
+    {
+      "id": "PBLN_000000000125271",
+      "title": "[충남] 2026년 하반기 중소기업 밀집지역 위기대응 체계 구축사업 Stand-up 맞춤지원 모집 공고",
+      "dday": 999,
+      "region": "전국",
+      "amount": "최대 1,000만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125271",
+      "createdAt": "2026-08-10 13:27:10"
+    },
+    {
+      "id": "PBLN_000000000125266",
+      "title": "[전남광주] 2026년 중동 상황 대응 긴급 수출물류비 사업 대상 모집 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125266",
+      "createdAt": "2026-08-10 11:26:18"
+    },
+    {
+      "id": "PBLN_000000000125248",
+      "title": "2026년 하반기 양산시 관광객 유치 인센티브 지원 계획 공고",
+      "dday": 999,
+      "region": "경남",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125248",
+      "createdAt": "2026-08-10 09:43:11"
+    },
+    {
+      "id": "PBLN_000000000125229",
+      "title": "2026년 이차전지 소재부품 기업대상 시제품 제작 지원프로그램 참여기업 추가 상시모집 공고",
+      "dday": 999,
+      "region": "경북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125229",
+      "createdAt": "2026-08-07 13:46:27"
+    },
+    {
+      "id": "PBLN_000000000125225",
+      "title": "[울산] 2026년 5차 사회연대경제 청년 일경험 시범사업 참여기업 추가 모집 공고",
+      "dday": 999,
+      "region": "울산",
+      "amount": "지원금 있음",
+      "target": "사회적기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125225",
+      "createdAt": "2026-08-07 13:26:34"
+    },
+    {
+      "id": "PBLN_000000000125210",
+      "title": "2026년 현장실습 훈련(시니어 인턴십) 지원사업 참여 기업 모집 공고(차오름)",
+      "dday": 999,
+      "region": "보건",
+      "amount": "최대 550만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125210",
+      "createdAt": "2026-08-07 10:42:49"
+    },
+    {
+      "id": "PBLN_000000000125154",
+      "title": "[경기] 성남시 2026년 산업기술보호 컨설팅 지원사업 모집 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125154",
+      "createdAt": "2026-08-06 10:30:33"
+    },
+    {
+      "id": "PBLN_000000000125144",
+      "title": "[경기] 2026년 에너지기술공유대학(ETU) 산업체 연계 인턴십 참여기업 모집 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125144",
+      "createdAt": "2026-08-06 09:30:21"
+    },
+    {
+      "id": "PBLN_000000000125119",
+      "title": "[전북] 2026년 산업체 애로기술 해결을 위한 기술자문 참여기업 모집 공고(지역지능화혁신인재양성사업)",
+      "dday": 999,
+      "region": "전북",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125119",
+      "createdAt": "2026-08-05 13:17:56"
+    },
+    {
+      "id": "PBLN_000000000125095",
+      "title": "[울산] 2026년 재난안전산업 육성지원사업 기업지원(대한민국 안전산업 박람회(BEXCO)) 상시모집 공고",
+      "dday": 999,
+      "region": "울산",
+      "amount": "최대 600만원",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125095",
+      "createdAt": "2026-08-05 09:59:55"
+    },
+    {
+      "id": "PBLN_000000000125089",
+      "title": "[울산] 울산콘텐츠코리아랩 U-Grow 상시 컨설팅 모집 공고",
+      "dday": 999,
+      "region": "울산",
+      "amount": "지원금 있음",
+      "target": "창업벤처",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125089",
+      "createdAt": "2026-08-05 09:24:58"
+    },
+    {
+      "id": "PBLN_000000000125084",
+      "title": "[경기] 화성시 2026년 중소기업 매출채권보험 지원사업 변경사항 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125084",
+      "createdAt": "2026-08-04 13:52:29"
+    },
+    {
+      "id": "PBLN_000000000125077",
+      "title": "[울산] 2026년 자동차 부품업종 근로자 지역정착 지원사업 참여기업 모집 수정 공고(지역ㆍ산업맞춤형 일자리지원 사업(자율계정))",
+      "dday": 999,
+      "region": "울산",
+      "amount": "최대 150만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125077",
+      "createdAt": "2026-08-04 13:34:19"
+    },
+    {
+      "id": "PBLN_000000000125061",
+      "title": "[경기] 안산시 2026년 온라인마케팅 지원사업 안산e스토어 입점 기업 모집 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125061",
+      "createdAt": "2026-08-04 11:27:54"
+    },
+    {
+      "id": "PBLN_000000000125046",
+      "title": "2026년 경북 로케이션 제작지원 사업 추가 공고",
+      "dday": 999,
+      "region": "경북",
+      "amount": "최대 7천만원",
+      "target": "중소기업",
+      "deadline": "예산 소진 시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000125046",
+      "createdAt": "2026-08-04 10:22:54"
+    },
+    {
+      "id": "PBLN_000000000124975",
+      "title": "2026년 EV플랫폼 연계부품 XRㆍ디지털트윈 기술지원 기반구축 사업 기업지원 통합 공고",
+      "dday": 999,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124975",
+      "createdAt": "2026-07-31 15:00:42"
+    },
+    {
+      "id": "PBLN_000000000124966",
+      "title": "2026년 기업승계 M&A 활성화를 위한 컨설팅 지원사업 시행계획 (변경 공고)",
+      "dday": 999,
+      "region": "전국",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124966",
+      "createdAt": "2026-07-31 13:39:54"
+    },
+    {
+      "id": "PBLN_000000000124940",
+      "title": "2026년 대경권(대구) 지역혁신클러스터육성(비R&D) 기업지원 수혜기업 상시 모집 공고",
+      "dday": 999,
+      "region": "산업",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 마감시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124940",
+      "createdAt": "2026-07-30 14:31:05"
+    },
+    {
+      "id": "PBLN_000000000124890",
+      "title": "[대구] 유성구 2026년 하반기 디지털 골목상점 참여업소 모집 공고",
+      "dday": 999,
+      "region": "대구",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124890",
+      "createdAt": "2026-07-30 10:11:20"
+    },
+    {
+      "id": "PBLN_000000000124861",
+      "title": "[인천] 2026년 8차 중소기업육성자금 지원 공고",
+      "dday": 999,
+      "region": "인천",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124861",
+      "createdAt": "2026-07-29 13:09:30"
+    },
+    {
+      "id": "PBLN_000000000124849",
+      "title": "[부산] 2026년 원부자재 공동구매 지원사업 신청기업 모집 공고",
+      "dday": 999,
+      "region": "부산",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124849",
+      "createdAt": "2026-07-29 10:43:07"
+    },
+    {
+      "id": "PBLN_000000000124841",
+      "title": "2026년 DXㆍAX 컨설팅 지원사업 모집 공고",
+      "dday": 999,
+      "region": "경기",
+      "amount": "최대 200만원",
+      "target": "중소기업",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124841",
+      "createdAt": "2026-07-29 10:01:46"
+    },
+    {
+      "id": "PBLN_000000000124792",
+      "title": "2026년 인증획득제품 해외 실증 지원사업(추경 포함) 추가 모집 공고",
+      "dday": 999,
+      "region": "전국",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124792",
+      "createdAt": "2026-07-28 11:04:52"
+    },
+    {
+      "id": "PBLN_000000000124747",
+      "title": "2026년 K-푸드페어ㆍ국제식품박람회 비대면 홍보 참여기업 상시 모집 공고",
+      "dday": 999,
+      "region": "농림",
+      "amount": "지원금 있음",
+      "target": "중소기업",
+      "deadline": "상시 접수",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124747",
+      "createdAt": "2026-07-27 13:06:26"
+    },
+    {
+      "id": "PBLN_000000000124693",
+      "title": "[전남광주] 광양시 2026년 2차 식품안심업소(음식점 위생등급) 지정 컨설팅 참여업소 모집 공고",
+      "dday": 999,
+      "region": "전남",
+      "amount": "지원금 있음",
+      "target": "소상공인",
+      "deadline": "모집 완료시",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124693",
+      "createdAt": "2026-07-24 11:00:11"
+    },
+    {
+      "id": "PBLN_000000000124676",
+      "title": "[서울] 2026년 하반기 소상공인 안전검사 지원사업 공고(생활용품 및 어린이제품)",
+      "dday": 999,
+      "region": "서울",
+      "amount": "최대 200만원",
+      "target": "소상공인",
+      "deadline": "예산 소진시까지",
+      "url": "https://www.bizinfo.go.kr/sii/siia/selectSIIA200Detail.do?pblancId=PBLN_000000000124676",
+      "createdAt": "2026-07-23 15:08:23"
     }
   ]
 }
